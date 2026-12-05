@@ -1,0 +1,31 @@
+{
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "prepared": "2026-11-04",
+  "assets": [
+    {
+      "id": "lilienstein",
+      "name": "Lilienstein",
+      "author": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/lilienstein",
+      "license": "CC0-1.0",
+      "local": "lilienstein-8k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/extra/Tonemapped%20JPG/lilienstein.jpg",
+      "md5": "ec0101625ef45d9b589ee7dfa91d5abf",
+      "bytes": 9820679,
+      "kind": "Tonemapped equirectangular photograph, 8192×4096"
+    },
+    {
+      "id": "forest_slope_2k",
+      "name": "Forest Slope 2K",
+      "author": "Andreas Mischok",
+      "source": "https://polyhaven.com/a/forest_slope",
+      "license": "CC0-1.0",
+      "local": "forest-slope-2k.hdr",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/forest_slope_2k.hdr",
+      "sha256": "aa76871c301a2ea5977043e48036b53bb3f26eff0d96fa833789a7738569c279",
+      "bytes": 7562873,
+      "kind": "Radiance HDR, verified official download. Metadata API returned HTTP 403."
+    }
+  ]
+}

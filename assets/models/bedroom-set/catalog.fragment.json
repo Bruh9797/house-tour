@@ -1,0 +1,393 @@
+{
+  "version": 1,
+  "totalBytes": 5615292,
+  "models": [
+    {
+      "id": "innerscene-haven-160-bed",
+      "kind": "bed",
+      "label": "Двуспальная кровать HAVEN 160",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0",
+      "download": "https://www.innerscene.com/api/library/haven-160-upholstered-oak-queen-bed-0d6b78d0/download",
+      "sourceSha256": "6f068d86529c2faf5231698b5155da052d1ee65e3caea8c457b3c73377dab82b",
+      "originalBytes": 13655968,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.784000039100647,
+        "y": 1.1099999845027924,
+        "z": 2.2434632666409016
+      },
+      "dimensions": {
+        "x": 1.6,
+        "y": 1.12,
+        "z": 2.05
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Foot rail | solid oak is on +Z. Headboard | oak surround is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": -0.0027683917433023453,
+        "front": {
+          "node": "Foot rail | solid oak",
+          "minZ": 1.0540000386536121,
+          "maxZ": 1.1160000376403332
+        },
+        "back": {
+          "node": "Headboard | oak surround",
+          "minZ": -1.1245000250637531,
+          "maxZ": -1.0195000283420086
+        }
+      },
+      "materialNames": [
+        "Upholstery | muted sage weave",
+        "Oak | natural satin finish",
+        "Cotton | warm ivory percale",
+        "Cotton | subtle seam thread",
+        "Linen | warm natural flax",
+        "Felt | floor protection",
+        "Graphite | recessed hardware"
+      ],
+      "materialRoleBindings": {
+        "Upholstery | muted sage weave": "fabric",
+        "Oak | natural satin finish": "wood",
+        "Cotton | warm ivory percale": "fabric",
+        "Cotton | subtle seam thread": "preserve",
+        "Linen | warm natural flax": "fabric",
+        "Felt | floor protection": "preserve",
+        "Graphite | recessed hardware": "metal"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres"
+      ],
+      "sourceGeometry": {
+        "meshes": 48,
+        "primitives": 48,
+        "triangles": 164850
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/bedroom-set/innerscene-haven-160-bed.glb",
+          "bytes": 1783680,
+          "sha256": "c8d4b8a7c89b0850b947d936241bbe60e638792ee9ff299aac8a5d355e501e24",
+          "textureLimit": 1024,
+          "meshes": 7,
+          "primitives": 7,
+          "triangles": 44505
+        },
+        "low": {
+          "url": "assets/models/bedroom-set/innerscene-haven-160-bed.low.glb",
+          "bytes": 763256,
+          "sha256": "5b8698133e0e609c793e9b503aee00787edee47ff43cc0df57bac3d2c030ad8f",
+          "textureLimit": 512,
+          "meshes": 7,
+          "primitives": 7,
+          "triangles": 23076
+        }
+      }
+    },
+    {
+      "id": "innerscene-two-door-wardrobe",
+      "kind": "wardrobe",
+      "label": "Двустворчатый шкаф",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/two-door-wardrobe-original-interior-furnishing-34cd4585",
+      "download": "https://www.innerscene.com/api/library/two-door-wardrobe-original-interior-furnishing-34cd4585/download",
+      "sourceSha256": "465801ff4cbfb7a14dada32029c8b0612e77b66f0d9dd37a7c6b4d1ed827fb41",
+      "originalBytes": 412616,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/two-door-wardrobe-original-interior-furnishing-34cd4585",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.2000000476837158,
+        "y": 2.100000048056245,
+        "z": 0.6740000210702419
+      },
+      "dimensions": {
+        "x": 1.35,
+        "y": 2.1,
+        "z": 0.58
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Cabinet handle is on +Z. Cabinet back is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": 0.03699999861419201,
+        "front": {
+          "node": "Cabinet handle",
+          "minZ": 0.35600000992417336,
+          "maxZ": 0.374000009149313
+        },
+        "back": {
+          "node": "Cabinet back",
+          "minZ": -0.2999999960884452,
+          "maxZ": -0.28399999532848597
+        }
+      },
+      "materialNames": [
+        "Warm painted timber",
+        "Brushed warm brass",
+        "Original oak grain"
+      ],
+      "materialRoleBindings": {
+        "Warm painted timber": "cabinet",
+        "Brushed warm brass": "metal",
+        "Original oak grain": "wood"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres"
+      ],
+      "sourceGeometry": {
+        "meshes": 22,
+        "primitives": 22,
+        "triangles": 5032
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/bedroom-set/innerscene-two-door-wardrobe.glb",
+          "bytes": 255424,
+          "sha256": "b34227d85b7a2a16944f487d3adb1f8671d6a1547549319d85fbc549e302a8c4",
+          "textureLimit": 1024,
+          "meshes": 3,
+          "primitives": 3,
+          "triangles": 5032
+        },
+        "low": {
+          "url": "assets/models/bedroom-set/innerscene-two-door-wardrobe.low.glb",
+          "bytes": 213604,
+          "sha256": "fe3ce7ac2f94d37491816503861e9b3d1c51592a678543a5d0ef5463d4c53a87",
+          "textureLimit": 512,
+          "meshes": 3,
+          "primitives": 3,
+          "triangles": 3268
+        }
+      }
+    },
+    {
+      "id": "innerscene-filled-bookshelf",
+      "kind": "bookcase",
+      "label": "Книжный стеллаж с книгами",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-medium-original-interior-furnishing-71edbaa9",
+      "download": "https://www.innerscene.com/api/library/filled-bookshelf-medium-original-interior-furnishing-71edbaa9/download",
+      "sourceSha256": "cdf7bf88ebbcdafcdc4ba519f5892444a0192e6a03a9f39bebe441078ad76d10",
+      "originalBytes": 1208620,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-medium-original-interior-furnishing-71edbaa9",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.000000024214387,
+        "y": 1.7999999765306711,
+        "z": 0.3199999928474426
+      },
+      "dimensions": {
+        "x": 1.2,
+        "y": 1.85,
+        "z": 0.32
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Book spine is on +Z. Cabinet back is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": 0,
+        "front": {
+          "node": "Book spine",
+          "minZ": 0.132000005338341,
+          "maxZ": 0.13800000539049506
+        },
+        "back": {
+          "node": "Cabinet back",
+          "minZ": -0.15999999549239874,
+          "maxZ": -0.14399999473243952
+        }
+      },
+      "materialNames": [
+        "Original blue_fabric upholstery",
+        "Original rust upholstery",
+        "Original sage upholstery",
+        "Original cream upholstery",
+        "Original walnut grain",
+        "Brushed warm brass",
+        "Original oak grain",
+        "Warm painted timber",
+        "Unprinted cream pages"
+      ],
+      "materialRoleBindings": {
+        "Original blue_fabric upholstery": "preserve",
+        "Original rust upholstery": "preserve",
+        "Original sage upholstery": "preserve",
+        "Original cream upholstery": "preserve",
+        "Original walnut grain": "wood",
+        "Brushed warm brass": "metal",
+        "Original oak grain": "wood",
+        "Warm painted timber": "preserve",
+        "Unprinted cream pages": "preserve"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres"
+      ],
+      "sourceGeometry": {
+        "meshes": 459,
+        "primitives": 459,
+        "triangles": 7092
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/bedroom-set/innerscene-filled-bookshelf.glb",
+          "bytes": 547544,
+          "sha256": "e4fe72c6de1fb6ce830b894c847a086b8f982f6afe34bf58513ba10246125b45",
+          "textureLimit": 1024,
+          "meshes": 9,
+          "primitives": 9,
+          "triangles": 7092
+        },
+        "low": {
+          "url": "assets/models/bedroom-set/innerscene-filled-bookshelf.low.glb",
+          "bytes": 517888,
+          "sha256": "4ef6b3d62e273c98eb56184881a72d582af9134534d598d0023b0cea71d1a40f",
+          "textureLimit": 256,
+          "meshes": 9,
+          "primitives": 9,
+          "triangles": 7092
+        }
+      }
+    },
+    {
+      "id": "innerscene-entry-140-bench",
+      "kind": "bench",
+      "label": "Скамья с корзинами ENTRY 140",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/entry-140-mudroom-bench-bacf7f7f",
+      "download": "https://www.innerscene.com/api/library/entry-140-mudroom-bench-bacf7f7f/download",
+      "sourceSha256": "5c708c58189c37047cc95d1c75f8cb6729061354f64b7fa5681597b9301f1857",
+      "originalBytes": 2341980,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/entry-140-mudroom-bench-bacf7f7f",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.453999999910593,
+        "y": 0.5811470746994019,
+        "z": 0.47299999836832285
+      },
+      "dimensions": {
+        "x": 0.9,
+        "y": 0.46,
+        "z": 0.35
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Basket | horizontal front rim is on +Z. Runtime yaw correction is 0°.",
+        "centerZ": 0.004500000271946192,
+        "front": {
+          "node": "Basket | horizontal front rim",
+          "minZ": 0.1945000048726797,
+          "maxZ": 0.2075000051409006
+        }
+      },
+      "materialNames": [
+        "Graphite | powder-coated steel",
+        "Nickel | brushed hardware",
+        "Oak | satin open-pore finish",
+        "Elastomer | pads and recesses",
+        "Sage_Linen | tactile finish"
+      ],
+      "materialRoleBindings": {
+        "Graphite | powder-coated steel": "metal",
+        "Nickel | brushed hardware": "metal",
+        "Oak | satin open-pore finish": "wood",
+        "Elastomer | pads and recesses": "preserve",
+        "Sage_Linen | tactile finish": "fabric"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres"
+      ],
+      "sourceGeometry": {
+        "meshes": 62,
+        "primitives": 62,
+        "triangles": 15472
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/bedroom-set/innerscene-entry-140-bench.glb",
+          "bytes": 946840,
+          "sha256": "26f1b4200c892cb3c1f234b3f49179c0a0b4854b6ed65f9e09336e470d066e2e",
+          "textureLimit": 1024,
+          "meshes": 5,
+          "primitives": 5,
+          "triangles": 12062
+        },
+        "low": {
+          "url": "assets/models/bedroom-set/innerscene-entry-140-bench.low.glb",
+          "bytes": 587056,
+          "sha256": "9c8515b1c221cba42523f7b7dd40af5affcb20dd4ea0bd8dc25aaec738539bad",
+          "textureLimit": 512,
+          "meshes": 5,
+          "primitives": 5,
+          "triangles": 5872
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2126 @@
+{
+  "version": 1,
+  "units": "m",
+  "models": [
+    {
+      "id": "glam-velvet-sofa",
+      "kind": "sofa",
+      "label": "Трёхместный диван Champagne",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 2.18,
+        "y": 0.82,
+        "z": 0.92
+      },
+      "nativeDimensions": {
+        "x": 2.1884430646896362,
+        "y": 0.7875414796253608,
+        "z": 1.0228285789489746
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Retain source orientation; correction verified in the assembled room."
+      },
+      "materialNames": [
+        "GlamVelvetSofa_legs",
+        "GlamVelvetSofa_feet",
+        "GlamVelvetSofa_fabric_champagne"
+      ],
+      "materialRoleBindings": {
+        "GlamVelvetSofa_legs": "preserve",
+        "GlamVelvetSofa_feet": "metal",
+        "GlamVelvetSofa_fabric_champagne": "fabric"
+      },
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa",
+      "provider": "Khronos / Wayfair",
+      "creator": "Eric Chadwick / Wayfair LLC",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "baked Champagne material variant",
+        "removed authoring punctual light",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlamVelvetSofa/glTF-Binary/GlamVelvetSofa.glb",
+      "sourceSha256": "67202c74a1a33377771f162dc7fad612a6c9bd51ee15124c488e9851d9ac5266",
+      "sourceDependencies": [],
+      "originalBytes": 3149844,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/glam-velvet-sofa.glb",
+          "bytes": 529000,
+          "sha256": "58296585d9e7083a1b4f93d2a3f0ce0d9aab37e21bf6d554861f4a5a24fdcaf6",
+          "textureLimit": 1024,
+          "triangles": 4196
+        },
+        "low": {
+          "url": "assets/models/optimized/glam-velvet-sofa.low.glb",
+          "bytes": 98620,
+          "sha256": "5e7a57d27e124a077e7d10c199c6f85c66702fb122c60efb20091ed1f4e52fbe",
+          "textureLimit": 512,
+          "triangles": 3214
+        }
+      }
+    },
+    {
+      "id": "modern_arm_chair_01",
+      "kind": "armchair",
+      "label": "Кресло из дерева и кожи",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.78,
+        "y": 0.92,
+        "z": 0.88
+      },
+      "nativeDimensions": {
+        "x": 0.8203444182872772,
+        "y": 1.0228520567470696,
+        "z": 0.9865616858005524
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "world-space vertex centroid above 72% of native height",
+        "upperBackrestMeanZ": -0.3856211850436625,
+        "boundsCenterZ": -0.08217088878154755,
+        "sampledVertices": 658,
+        "authoredFront": "+Z",
+        "notes": "The measured backrest places the source front on +Z."
+      },
+      "materialNames": [
+        "modern_arm_chair_01_legs",
+        "modern_arm_chair_01_pillow"
+      ],
+      "materialRoleBindings": {
+        "modern_arm_chair_01_legs": "wood",
+        "modern_arm_chair_01_pillow": "fabric"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/modern_arm_chair_01",
+      "provider": "Poly Haven",
+      "creator": "Vibrant Nordic",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
+      "sourceSha256": "d31be520add2603447b43acedbdacf9516866f7c89e9ea9230c9edbac9cc6e6a",
+      "sourceMd5": "a5ce303bc2962fe98b733fcdfa5a842b",
+      "metadata": "https://api.polyhaven.com/info/modern_arm_chair_01",
+      "files": "https://api.polyhaven.com/files/modern_arm_chair_01",
+      "sourceDependencies": [
+        {
+          "uri": "textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+          "sha256": "2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8",
+          "bytes": 302377
+        },
+        {
+          "uri": "textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+          "sha256": "af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de",
+          "bytes": 560864
+        },
+        {
+          "uri": "textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+          "sha256": "fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a",
+          "bytes": 321223
+        },
+        {
+          "uri": "textures/modern_arm_chair_01_legs_diff_1k.jpg",
+          "sha256": "6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536",
+          "bytes": 460937
+        },
+        {
+          "uri": "textures/modern_arm_chair_01_legs_arm_1k.jpg",
+          "sha256": "c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d",
+          "bytes": 577931
+        },
+        {
+          "uri": "modern_arm_chair_01.bin",
+          "sha256": "8755f2f498c0bb165660379d1b045465751c16bbeaf553c8dd76bb14c16d1ff6",
+          "bytes": 240728
+        },
+        {
+          "uri": "textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+          "sha256": "f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7",
+          "bytes": 228851
+        }
+      ],
+      "originalBytes": 2698032,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/modern_arm_chair_01.glb",
+          "bytes": 435428,
+          "sha256": "d188b0f21dc1c07ec5a10c3e364dff7789a8f97440e6e27e027f1aa522f9699a",
+          "textureLimit": 1024,
+          "triangles": 8916
+        },
+        "low": {
+          "url": "assets/models/optimized/modern_arm_chair_01.low.glb",
+          "bytes": 128600,
+          "sha256": "523cfdd6404192c6e3f09ef09d376a81259a5ceaf4b326f933432b3aea180223",
+          "textureLimit": 512,
+          "triangles": 6457
+        }
+      }
+    },
+    {
+      "id": "modern_coffee_table_01",
+      "kind": "coffeeTable",
+      "label": "Кофейный стол из камня и дерева",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 1.2,
+        "y": 0.39,
+        "z": 0.6
+      },
+      "nativeDimensions": {
+        "x": 0.6000000238418579,
+        "y": 0.38999998569488525,
+        "z": 1.2018300294876099
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 90,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Native long axis is Z (1.20183 m versus X 0.6 m); rotate 90° to align the placed 1.2 m table width with local X."
+      },
+      "materialNames": [
+        "modern_coffee_table_01"
+      ],
+      "materialRoleBindings": {
+        "modern_coffee_table_01": "preserve"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/modern_coffee_table_01",
+      "provider": "Poly Haven",
+      "creator": "Amin",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+      "sourceSha256": "a35d811da4c174d0c888f23353dda21501763dbf5505c66f57fef4b3f613e50c",
+      "sourceMd5": "f1c079ab5bc307630258cf3b40910511",
+      "metadata": "https://api.polyhaven.com/info/modern_coffee_table_01",
+      "files": "https://api.polyhaven.com/files/modern_coffee_table_01",
+      "sourceDependencies": [
+        {
+          "uri": "modern_coffee_table_01.bin",
+          "sha256": "b8fe0d49041b879a5d5962685a39e3daf009679f7b6a88ced1347e6dc6c0851e",
+          "bytes": 154864
+        },
+        {
+          "uri": "textures/modern_coffee_table_01_rough_1k.jpg",
+          "sha256": "8013b48b0ebb845907f840afcae9cbc915a5205ac82ed99cbba31771febacb0f",
+          "bytes": 403959
+        },
+        {
+          "uri": "textures/modern_coffee_table_01_diff_1k.jpg",
+          "sha256": "069b89dd3ef03ddcbb7b2e6a124b1903aa7848394509121aa19f87bd0ef0218c",
+          "bytes": 410569
+        },
+        {
+          "uri": "textures/modern_coffee_table_01_nor_gl_1k.jpg",
+          "sha256": "43e0d317d0f8418b130c0058c645225ee83b808b1dc0e5e7236bead3bdd77139",
+          "bytes": 359134
+        }
+      ],
+      "originalBytes": 1331297,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/modern_coffee_table_01.glb",
+          "bytes": 237408,
+          "sha256": "934329a54f612cd9d680a8eb2bd73d3e8fb55358647f165748d7fae8b7eb9d8b",
+          "textureLimit": 1024,
+          "triangles": 4504
+        },
+        "low": {
+          "url": "assets/models/optimized/modern_coffee_table_01.low.glb",
+          "bytes": 61764,
+          "sha256": "5db913987ef289e1aaca5d3a1e933a586f8543b86eacf9d25a55756a12d1efa9",
+          "textureLimit": 512,
+          "triangles": 3152
+        }
+      }
+    },
+    {
+      "id": "side_table_01",
+      "kind": "nightstand",
+      "label": "Дубовый прикроватный столик с двумя полками",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.5,
+        "y": 0.55,
+        "z": 0.42
+      },
+      "nativeDimensions": {
+        "x": 0.5500000715255737,
+        "y": 0.5506622816901654,
+        "z": 0.45000001788139343
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Open two-shelf side table, not a drawer cabinet; source is open in ±Z. Upper-geometry Z centroid ≈0, bounds Z ±0.225 m. No directional backrest."
+      },
+      "materialNames": [
+        "side_table_01"
+      ],
+      "materialRoleBindings": {
+        "side_table_01": "preserve"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/side_table_01",
+      "provider": "Poly Haven",
+      "creator": "James Ray Cock",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/side_table_01/side_table_01_1k.gltf",
+      "sourceSha256": "a441125a4f660a23a31601aedd9aa379c6febf2b35171c08814187b5ec5a3309",
+      "sourceMd5": "4f72b88ca0cb4329d09d87788df495f3",
+      "metadata": "https://api.polyhaven.com/info/side_table_01",
+      "files": "https://api.polyhaven.com/files/side_table_01",
+      "sourceDependencies": [
+        {
+          "uri": "side_table_01.bin",
+          "sha256": "b1f2a0519fc61cded1fdeac8169ac5b077836052671cd39a35cb56576c9aa11e",
+          "bytes": 117784
+        },
+        {
+          "uri": "textures/side_table_01_diff_1k.jpg",
+          "sha256": "e0d9f2f91bede592868f9b89d141f5e8542524b8356f1b68f0f5c6bb6447731d",
+          "bytes": 183315
+        },
+        {
+          "uri": "textures/side_table_01_nor_gl_1k.jpg",
+          "sha256": "14850c49ae1e06cf8701eac4fed2163c2ad075978d2878fcaa079dffe1fd1195",
+          "bytes": 71744
+        },
+        {
+          "uri": "textures/side_table_01_arm_1k.jpg",
+          "sha256": "ebaef894800faa2e09df7001c1536055c97648428410a9de76bb191aec00c014",
+          "bytes": 129725
+        }
+      ],
+      "originalBytes": 505268,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/side_table_01.glb",
+          "bytes": 243356,
+          "sha256": "86e8b3e7df35959277916dbcd09a7c6ad71e82b7cfe57e475ebccad0b1a0a031",
+          "textureLimit": 1024,
+          "triangles": 2756
+        },
+        "low": {
+          "url": "assets/models/optimized/side_table_01.low.glb",
+          "bytes": 71352,
+          "sha256": "d6c33b2a5c0cff9f5bced21eb6b5c54c808b57dea9e1a47abb8f1085042fc3c2",
+          "textureLimit": 512,
+          "triangles": 1958
+        }
+      }
+    },
+    {
+      "id": "arc-oak-chair",
+      "kind": "chair",
+      "label": "Обеденный стул ARC из дуба и льна",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.47,
+        "y": 0.89,
+        "z": 0.53
+      },
+      "nativeDimensions": {
+        "x": 0.5020000226795778,
+        "y": 0.8945000171661377,
+        "z": 0.5829308032989502
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "world-space vertex centroid above 72% of native height",
+        "upperBackrestMeanZ": -0.26183888630049856,
+        "boundsCenterZ": -0.03396540880203247,
+        "sampledVertices": 3334,
+        "authoredFront": "+Z",
+        "notes": "The measured backrest places the source front on +Z."
+      },
+      "materialNames": [
+        "Charcoal felt | foot glides and underside",
+        "Oatmeal | interlaced natural linen",
+        "Linen cord | warm flax",
+        "Natural oak | satin clear oil"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/arc-oak-upholstered-dining-chair-09932cbc",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/arc-oak-upholstered-dining-chair-09932cbc/download",
+      "sourceSha256": "38b73f926eac84c2417af3bc7833644a6756268ed3c07b0b102428a2c5266c9a",
+      "sourceDependencies": [],
+      "originalBytes": 4024180,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/arc-oak-chair.glb",
+          "bytes": 458124,
+          "sha256": "a1f20aaa809d64b3cfdb13dbb07a92f5878dd63a68fb524c884a79d05cda5654",
+          "textureLimit": 1024,
+          "triangles": 27828
+        },
+        "low": {
+          "url": "assets/models/optimized/arc-oak-chair.low.glb",
+          "bytes": 170560,
+          "sha256": "05b8de74f958be668355bfb80d61475b44128c16410aaf0aab4870ef9ec3426b",
+          "textureLimit": 512,
+          "triangles": 19474
+        }
+      }
+    },
+    {
+      "id": "modern_wooden_cabinet",
+      "kind": "tvCabinet",
+      "label": "Деревянная консоль",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 1.8,
+        "y": 0.56,
+        "z": 0.43
+      },
+      "nativeDimensions": {
+        "x": 2.4400004148483276,
+        "y": 0.6801425069570541,
+        "z": 0.5200000107288361
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Retain source orientation; correction verified in the assembled room."
+      },
+      "materialNames": [
+        "modern_wooden_cabinet"
+      ],
+      "materialRoleBindings": {
+        "modern_wooden_cabinet": "wood"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+      "provider": "Poly Haven",
+      "creator": "Patrik Pangerl",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+      "sourceSha256": "9c0765063297018e854d11bc27da3cbab3c33904a3be2f5c15f46635df7e857f",
+      "sourceMd5": "623406579e948eb75ff52ec1498085c8",
+      "metadata": "https://api.polyhaven.com/info/modern_wooden_cabinet",
+      "files": "https://api.polyhaven.com/files/modern_wooden_cabinet",
+      "sourceDependencies": [
+        {
+          "uri": "modern_wooden_cabinet.bin",
+          "sha256": "04e664a95f52c48d0caa8c3148ab7e4ad4a0554b37a2a5c0e39dc6ed6c46cafe",
+          "bytes": 1170136
+        },
+        {
+          "uri": "textures/modern_wooden_cabinet_nor_gl_1k.jpg",
+          "sha256": "f08b3d0619a60e2eac19c9d9c0d7dc0e3eb75af2692d84b32ddfd12d857c15ab",
+          "bytes": 430053
+        },
+        {
+          "uri": "textures/modern_wooden_cabinet_arm_1k.jpg",
+          "sha256": "fad6df227ec6d431387b10bd244a0d087e89e6dce0b1c732df5c87f0a1def3f5",
+          "bytes": 574020
+        },
+        {
+          "uri": "textures/modern_wooden_cabinet_diff_1k.jpg",
+          "sha256": "e494b67439da73775413d6aaea369ae05a8ebd7705be8df08dbcd2ee4fd545e4",
+          "bytes": 670353
+        }
+      ],
+      "originalBytes": 2855522,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/modern_wooden_cabinet.glb",
+          "bytes": 495048,
+          "sha256": "5b3be7035e9080ff6da1e210cb75aad581ba952809c0e7e8414fe52195c9bf73",
+          "textureLimit": 1024,
+          "triangles": 24976
+        },
+        "low": {
+          "url": "assets/models/optimized/modern_wooden_cabinet.low.glb",
+          "bytes": 277724,
+          "sha256": "1d131a8e154fbf07b558e9daa9602e5930823153421543b57997dd3ca3b79cf9",
+          "textureLimit": 512,
+          "triangles": 19391
+        }
+      }
+    },
+    {
+      "id": "halo-oak-table",
+      "kind": "diningTable",
+      "label": "Круглый дубовый стол HALO",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 1,
+        "y": 0.75,
+        "z": 1
+      },
+      "nativeDimensions": {
+        "x": 1.2000000476837158,
+        "y": 0.75,
+        "z": 1.2000000476837158
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Rotationally symmetric tabletop."
+      },
+      "materialNames": [
+        "Black felt floor glides",
+        "Satin oak | longitudinal grain",
+        "Satin oak | end grain",
+        "Blackened steel mounting hardware",
+        "Fastener socket recess",
+        "Charcoal fine-textured powdercoat"
+      ],
+      "materialRoleBindings": {
+        "Satin oak | longitudinal grain": "wood",
+        "Satin oak | end grain": "wood"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/halo-120-round-dining-table-d1ecf403",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/halo-120-round-dining-table-d1ecf403/download",
+      "sourceSha256": "1275841cdf5a7dbd780070b0a79cafa17ed1b3a03e37cf74acf9008eff437387",
+      "sourceDependencies": [],
+      "originalBytes": 2019664,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/halo-oak-table.glb",
+          "bytes": 229472,
+          "sha256": "8900378409106c3a229a4c677af9beb7004629c55e838e8e4065483c91c6cbf9",
+          "textureLimit": 1024,
+          "triangles": 7440
+        },
+        "low": {
+          "url": "assets/models/optimized/halo-oak-table.low.glb",
+          "bytes": 62580,
+          "sha256": "00a31e09a0b6ab37e295a23cedb6e49ddf80c3c1edba71399094f92ee7bb63c4",
+          "textureLimit": 512,
+          "triangles": 5279
+        }
+      }
+    },
+    {
+      "id": "modern_ceiling_lamp_01",
+      "kind": "pendantLamp",
+      "label": "Подвесной светильник с матовым плафоном",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.3855828395519151,
+        "y": 0.85,
+        "z": 0.3855930489962501
+      },
+      "nativeDimensions": {
+        "x": 0.4316493272781372,
+        "y": 0.9515514969825745,
+        "z": 0.4316607564687729
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Hanging rotationally symmetric fixture; lower pivot is its minimum Y. Mount from ceiling using a vertical offset."
+      },
+      "materialNames": [
+        "modern_ceiling_lamp_01_glass",
+        "modern_ceiling_lamp_01",
+        "modern_ceiling_globe"
+      ],
+      "materialRoleBindings": {
+        "modern_ceiling_lamp_01_glass": "glass",
+        "modern_ceiling_lamp_01": "metal",
+        "modern_ceiling_globe": "glass"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "provider": "Poly Haven",
+      "creator": "James Ray Cock",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+      "sourceSha256": "f88b5d0a81fa813457a77474e7e4e812f97ad5fac2109ba03ddb183274be3f8c",
+      "sourceMd5": "b85c212ffcc2cb9c74b9e68f314fec3b",
+      "metadata": "https://api.polyhaven.com/info/modern_ceiling_lamp_01",
+      "files": "https://api.polyhaven.com/files/modern_ceiling_lamp_01",
+      "sourceDependencies": [
+        {
+          "uri": "textures/modern_ceiling_lamp_01_arm_1k.jpg",
+          "sha256": "f4c6a8e7c86b1deaaf0f74099539ff635063b63f594b0fadfc3ec8fac805df4e",
+          "bytes": 124022
+        },
+        {
+          "uri": "textures/modern_ceiling_lamp_01_diff_1k.jpg",
+          "sha256": "c08bfbf7576a86a4a09d386ae9f0a92965fc652bf82f3a8dba1c796b1aa9e535",
+          "bytes": 79705
+        },
+        {
+          "uri": "modern_ceiling_lamp_01.bin",
+          "sha256": "ae5140a64e12e639554158901a5e92340bb37c706096ff255804e3220fb96367",
+          "bytes": 146828
+        },
+        {
+          "uri": "textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+          "sha256": "dd75bd21a901581325f5c363bd89b45430b8531cb27dead314cd087196a33c27",
+          "bytes": 79333
+        }
+      ],
+      "originalBytes": 436065,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/modern_ceiling_lamp_01.glb",
+          "bytes": 193216,
+          "sha256": "61e935e357a6144fc9f7a75e92c4ec46def78b1af361e25b574a775e1df3238f",
+          "textureLimit": 1024,
+          "triangles": 5602
+        },
+        "low": {
+          "url": "assets/models/optimized/modern_ceiling_lamp_01.low.glb",
+          "bytes": 74344,
+          "sha256": "1b7f65df2655d196a138d5fe807af82f4b0601ede66490d902085ebd15b92ec3",
+          "textureLimit": 512,
+          "triangles": 5108
+        }
+      }
+    },
+    {
+      "id": "ceramic_vase_03",
+      "kind": "vase",
+      "label": "Керамическая декоративная ваза",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.07584334429611661,
+        "y": 0.28,
+        "z": 0.07584273260212217
+      },
+      "nativeDimensions": {
+        "x": 0.1122405156493187,
+        "y": 0.4143718169798376,
+        "z": 0.11223961040377617
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Rotationally symmetric tabletop object; no directional front. Minimum Y is its support surface."
+      },
+      "materialNames": [
+        "ceramic_vase_03"
+      ],
+      "materialRoleBindings": {
+        "ceramic_vase_03": "ceramic"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/ceramic_vase_03",
+      "provider": "Poly Haven",
+      "creator": "James Ray Cock",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceramic_vase_03/ceramic_vase_03_1k.gltf",
+      "sourceSha256": "72ea418ae3a761a651ea6bc4ce6daced649a2bd6c1c570227ba73af9e25d07f4",
+      "sourceMd5": "5c5ad889be3b7464bc87d29f0d85cd73",
+      "metadata": "https://api.polyhaven.com/info/ceramic_vase_03",
+      "files": "https://api.polyhaven.com/files/ceramic_vase_03",
+      "sourceDependencies": [
+        {
+          "uri": "textures/ceramic_vase_03_rough_1k.jpg",
+          "sha256": "5db8b7b46da1c0354aec3ace7c3c0234c35211614d4cc82b5d1dd6257d11ada3",
+          "bytes": 154214
+        },
+        {
+          "uri": "textures/ceramic_vase_03_nor_gl_1k.jpg",
+          "sha256": "bf5afd92bcf977af46f2f279d8fc025ce1dd5f69f4205dc6ac2a97df1759d426",
+          "bytes": 181966
+        },
+        {
+          "uri": "ceramic_vase_03.bin",
+          "sha256": "19ced3c9a4231e0e0f0d2693661e40db15590ad99b3c84feecaa19067311fa6b",
+          "bytes": 299232
+        },
+        {
+          "uri": "textures/ceramic_vase_03_diff_1k.jpg",
+          "sha256": "a939cd965fa2a3b5240e2c2a3cecdd404ae66542abb967d1ebcbdfa9657a0212",
+          "bytes": 127057
+        }
+      ],
+      "originalBytes": 765159,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/ceramic_vase_03.glb",
+          "bytes": 401240,
+          "sha256": "f730d5b4aa4491c4256e4d987704dd0bb004ff0ec198eb5348e2d61649318bc7",
+          "textureLimit": 1024,
+          "triangles": 11136
+        },
+        "low": {
+          "url": "assets/models/optimized/ceramic_vase_03.low.glb",
+          "bytes": 115780,
+          "sha256": "fdb31f52e83fcd765ba595d9a58729cb264e2271fc9fab582b67e20a230cc1c7",
+          "textureLimit": 512,
+          "triangles": 7794
+        }
+      }
+    },
+    {
+      "id": "potted_plant_04",
+      "kind": "pottedPlant",
+      "label": "Комнатное растение в кашпо",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.5335550031103294,
+        "y": 0.85,
+        "z": 0.5871535370690181
+      },
+      "nativeDimensions": {
+        "x": 0.16788632422685623,
+        "y": 0.2674576655845158,
+        "z": 0.18475142866373062
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Natural plant; no functional front. Preserve original leaf, soil and pot atlas together."
+      },
+      "materialNames": [
+        "potted_plant_04"
+      ],
+      "materialRoleBindings": {
+        "potted_plant_04": "preserve"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/potted_plant_04",
+      "provider": "Poly Haven",
+      "creator": "James Ray Cock",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf",
+      "sourceSha256": "b3a3bc3e97da75844999c4da07b7104b6c023f729a7c045979929b9504184339",
+      "sourceMd5": "077d481764145f6e5e256593aab427bb",
+      "metadata": "https://api.polyhaven.com/info/potted_plant_04",
+      "files": "https://api.polyhaven.com/files/potted_plant_04",
+      "sourceDependencies": [
+        {
+          "uri": "potted_plant_04.bin",
+          "sha256": "158c1d27503d4845eb3573f00c01ae3f4f77f1d6ca8754c67bf1762745946f7f",
+          "bytes": 241800
+        },
+        {
+          "uri": "textures/potted_plant_04_nor_gl_1k.jpg",
+          "sha256": "66e4627f6691a2d8104a6c53a39b41daddbd5bad8103e73f372c39166a3dcb07",
+          "bytes": 817786
+        },
+        {
+          "uri": "textures/potted_plant_04_arm_1k.jpg",
+          "sha256": "7f3288345570ef700c851ea382ed267490ffc8c901ccc31f2ec5507e4d098e48",
+          "bytes": 478413
+        },
+        {
+          "uri": "textures/potted_plant_04_diff_1k.jpg",
+          "sha256": "8693a971557fbafb12a24a2e23c1a04ab6b04ecdc4d26808c5ad3516a4971f24",
+          "bytes": 577545
+        }
+      ],
+      "originalBytes": 2122625,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/potted_plant_04.glb",
+          "bytes": 507880,
+          "sha256": "f6733701af6e48b65f2eb3899a9b36319a81a44e58f9be53eb8ba9c31171db39",
+          "textureLimit": 1024,
+          "triangles": 8929
+        },
+        "low": {
+          "url": "assets/models/optimized/potted_plant_04.low.glb",
+          "bytes": 171604,
+          "sha256": "703682c972b8e4fb6df92833d60d137bc13ab96c806fa32b0655d9cb0d8a8920",
+          "textureLimit": 512,
+          "triangles": 8295
+        }
+      }
+    },
+    {
+      "id": "interior-tv",
+      "kind": "television",
+      "label": "Телевизор 55 дюймов на подставке",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 1.23,
+        "y": 0.782,
+        "z": 0.25
+      },
+      "nativeDimensions": {
+        "x": 1.2305911779403687,
+        "y": 0.7823950052261353,
+        "z": 0.2500000074505806
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "The screen is on +Z and connector recesses are on -Z."
+      },
+      "materialNames": [
+        "Bezel, dark graphite brushed aluminium",
+        "Stand, dark silver metal",
+        "Rear cover, textured black plastic",
+        "Screen, dark glossy glass",
+        "Status lamp window",
+        "Connector recesses",
+        "Dark steel bracket and inserts"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/flat-screen-tv-55-inch-on-a-pedestal-stand-44fcc478",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/flat-screen-tv-55-inch-on-a-pedestal-stand-44fcc478/download",
+      "sourceSha256": "a169228958f0339fd728f7867b0d669956d650158436b438d3f400e55ce3c25b",
+      "sourceDependencies": [],
+      "originalBytes": 4924888,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/interior-tv.glb",
+          "bytes": 144132,
+          "sha256": "85e14d724ee619cb7a810cbe1ae66faa653ebee11c14a32ed31b49999ad696f3",
+          "textureLimit": 1024,
+          "triangles": 11428
+        },
+        "low": {
+          "url": "assets/models/optimized/interior-tv.low.glb",
+          "bytes": 56504,
+          "sha256": "229e4b4572146c7caa862b72099c0d2f74f1294c8511cc637c040e453113af50",
+          "textureLimit": 512,
+          "triangles": 8088
+        }
+      }
+    },
+    {
+      "id": "interior-curtain",
+      "kind": "curtains",
+      "label": "Две льняные шторы с карнизом",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 2.12,
+        "y": 2.1935,
+        "z": 0.078
+      },
+      "nativeDimensions": {
+        "x": 2.119999885559082,
+        "y": 2.193499803543091,
+        "z": 0.07800000160932541
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "An open symmetrical curtain pair with a brass rod."
+      },
+      "materialNames": [
+        "Original rust upholstery",
+        "Original teal upholstery",
+        "Brushed warm brass"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/curtain-pair-open-original-interior-furnishing-8c8dbd3d",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "recolored the original textile to a warm neutral palette and softened the normal map",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/curtain-pair-open-original-interior-furnishing-8c8dbd3d/download",
+      "sourceSha256": "b5a71a2ce35b2d7862d3315729953a385631c28b4a0f7e1597a98f5c50c0bc7a",
+      "sourceDependencies": [],
+      "originalBytes": 297972,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/interior-curtain.glb",
+          "bytes": 52828,
+          "sha256": "cda01955d470c7c591753d9315cec8d7504dad1062037195fc991de2b47aec2b",
+          "textureLimit": 1024,
+          "triangles": 9516
+        },
+        "low": {
+          "url": "assets/models/optimized/interior-curtain.low.glb",
+          "bytes": 51540,
+          "sha256": "984a85529f53edbd2b5402d719d3e7c26c90e3f5c6316740063935831c1bf66f",
+          "textureLimit": 512,
+          "triangles": 7072
+        }
+      }
+    },
+    {
+      "id": "woven-rug",
+      "kind": "rug",
+      "label": "Шерстяной ковёр с тканым узором",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 2.55,
+        "y": 0.008,
+        "z": 2.08
+      },
+      "nativeDimensions": {
+        "x": 1.600000023841858,
+        "y": 0.00800000037997961,
+        "z": 1
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Horizontal textile, underside at Y=0."
+      },
+      "materialNames": [
+        "FT_049_mat_burgundy_ochre_wool"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://note.com/3peta/n/nc86727d49d7b",
+      "provider": "Tales on a Table",
+      "creator": "Sanpeita Kaminuma (k3peta)",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "recolored the original textile to a warm neutral palette and softened the normal map",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://github.com/k3peta/tales-on-a-table/releases/download/v2026.10.18/FT_049_CC0.zip",
+      "sourceSha256": "44b41ffc439358250abbd568df1614eb09fcc46af4ca216155f72ef25b101868",
+      "sourceDependencies": [],
+      "originalBytes": 301420,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/woven-rug.glb",
+          "bytes": 16072,
+          "sha256": "b9eace50f65e87e69101bd08e580dbde60867502f2a8a5eaf9ce849d5954a1f8",
+          "textureLimit": 1024,
+          "triangles": 380
+        },
+        "low": {
+          "url": "assets/models/optimized/woven-rug.low.glb",
+          "bytes": 13192,
+          "sha256": "0b7b9184311bdb568312c4a9b61d0306e3b06a1697b20b5a8ce58c4207ae9999",
+          "textureLimit": 512,
+          "triangles": 380
+        }
+      }
+    },
+    {
+      "id": "reading-floor-lamp",
+      "kind": "floorLamp",
+      "label": "Торшер с льняным абажуром",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.6221970115547703,
+        "y": 1.57,
+        "z": 0.5909504812281129
+      },
+      "nativeDimensions": {
+        "x": 0.6233020317064897,
+        "y": 1.572788315607406,
+        "z": 0.5920000076293946
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Retain source orientation; correction verified in the assembled room."
+      },
+      "materialNames": [
+        "Satin champagne bronze",
+        "Woven neutral fabric",
+        "Satin teak | longitudinal grain",
+        "Satin teak | end grain",
+        "Warm opal luminous diffuser"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/beacon-tripod-floor-lamp-81bd9790",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "recolored the original textile to a warm neutral palette and softened the normal map",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/beacon-tripod-floor-lamp-81bd9790/download",
+      "sourceSha256": "b3f1e992a509a6e5bfdc0a523091c2947a89f42626664a039933ec947b9938b3",
+      "sourceDependencies": [],
+      "originalBytes": 1068708,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/reading-floor-lamp.glb",
+          "bytes": 144356,
+          "sha256": "949c3318707900745fb1adcf71933ef18e6b431fb7e29c1abf504f76af5318b1",
+          "textureLimit": 1024,
+          "triangles": 6312
+        },
+        "low": {
+          "url": "assets/models/optimized/reading-floor-lamp.low.glb",
+          "bytes": 111668,
+          "sha256": "4e707d9c1d5e87be69d055b69a12f860ad7e573123d8b660af370620eff50f73",
+          "textureLimit": 512,
+          "triangles": 4708
+        }
+      }
+    },
+    {
+      "id": "interior-books",
+      "kind": "books",
+      "label": "Стопка книг",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.24495566961671153,
+        "y": 0.1,
+        "z": 0.3006789913965606
+      },
+      "nativeDimensions": {
+        "x": 0.24495566414152564,
+        "y": 0.09999999776482582,
+        "z": 0.3006789846758614
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Tabletop book stack with support at the minimum Y."
+      },
+      "materialNames": [
+        "Warm ivory satin cabinet enamel",
+        "Warm unprinted paper",
+        "Muted sage satin cabinet enamel",
+        "Warm unprinted paper.001",
+        "Ochre cloth book cover",
+        "Warm unprinted paper.002"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/bound-three-books-b266be0c",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://www.innerscene.com/api/library/bound-three-books-b266be0c/download",
+      "sourceSha256": "01d89b927d09a1a81e0e37412f2f83268f94d3a16db4f11f22c20a25b0b19e9b",
+      "sourceDependencies": [],
+      "originalBytes": 192052,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/interior-books.glb",
+          "bytes": 37856,
+          "sha256": "244d286fb0f92842737bd2628c0db37587bece4041f02e83b7c145e4700db775",
+          "textureLimit": 1024,
+          "triangles": 3780
+        },
+        "low": {
+          "url": "assets/models/optimized/interior-books.low.glb",
+          "bytes": 33368,
+          "sha256": "9e80cf58be79c11ebd638fe12b3ee24f11647f41fda85a55c28d40b2ac103b68",
+          "textureLimit": 512,
+          "triangles": 2740
+        }
+      }
+    },
+    {
+      "id": "hanging_picture_frame_02",
+      "kind": "wallArt",
+      "label": "Картина в деревянной раме",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.8721036441387918,
+        "y": 0.58,
+        "z": 0.03836716911336297
+      },
+      "nativeDimensions": {
+        "x": 0.7518134415149689,
+        "y": 0.4999999701976776,
+        "z": 0.03307514381594956
+      },
+      "authoredFront": "+Z after yawCorrection",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "source geometry and documented shape",
+        "notes": "Retain source orientation; correction verified in the assembled room."
+      },
+      "materialNames": [
+        "hanging_picture_frame_02_artwork",
+        "hanging_picture_frame_02"
+      ],
+      "materialRoleBindings": {},
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://polyhaven.com/a/hanging_picture_frame_02",
+      "provider": "Poly Haven",
+      "creator": "James Ray Cock",
+      "modifications": [
+        "prune unused resources",
+        "weld duplicate vertices",
+        "embedded WebP textures 1024px / 512px",
+        "low variant geometric simplification",
+        "removed the separate protective glass for the real-time display",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_picture_frame_02/hanging_picture_frame_02_1k.gltf",
+      "sourceSha256": "ea9a1d44e8d794e224a5342204669a328b57d64d5df629d1d5d86e60e27245e5",
+      "sourceMd5": "4db648e1f6ba5444a53adb31c81c8705",
+      "metadata": "https://api.polyhaven.com/info/hanging_picture_frame_02",
+      "files": "https://api.polyhaven.com/files/hanging_picture_frame_02",
+      "sourceDependencies": [
+        {
+          "uri": "textures/hanging_picture_frame_02_diff_1k.jpg",
+          "sha256": "575f2b6481b9e02474750ded776a0b490744228cb64d9b346f28bd78b9cf5897",
+          "bytes": 146402
+        },
+        {
+          "uri": "textures/hanging_picture_frame_02_artwork_diff_1k.jpg",
+          "sha256": "7e26aee962965fb201975ef5a99e2751a24c4b461b48e8348cea9f31cde027c2",
+          "bytes": 138383
+        },
+        {
+          "uri": "textures/hanging_picture_frame_02_arm_1k.jpg",
+          "sha256": "67378630bc6bb69799f8ee0fde4ab11ecd9e7a43ed3dfef402fdd784d8c2cea3",
+          "bytes": 113780
+        },
+        {
+          "uri": "textures/hanging_picture_frame_02_artwork_nor_gl_1k.jpg",
+          "sha256": "8a700c0d7d3f464177ead95879d60a8bf43ef77c034881379b2c036406ab9e27",
+          "bytes": 45035
+        },
+        {
+          "uri": "textures/hanging_picture_frame_02_artwork_roughness_1k.jpg",
+          "sha256": "305018ab800cbd02d61c08f9c5a422c2777f2b5cbb20579f671be56a1fb21853",
+          "bytes": 74142
+        },
+        {
+          "uri": "hanging_picture_frame_02.bin",
+          "sha256": "0ed5813c8b30f63807ffac962e47135d3248b3804e07cb93862c13e29bed83d8",
+          "bytes": 115080
+        },
+        {
+          "uri": "textures/hanging_picture_frame_02_nor_gl_1k.jpg",
+          "sha256": "79367cf9d7e4981263dd1439297585148d6c93500acaffa7afeb534351e68b86",
+          "bytes": 56776
+        }
+      ],
+      "originalBytes": 696031,
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/hanging_picture_frame_02.glb",
+          "bytes": 281484,
+          "sha256": "2eaa2a5ad7bce7dd323327a375ceaf3b70762c5ff1e2dcf44a58417f133052c1",
+          "textureLimit": 1024,
+          "triangles": 3676
+        },
+        "low": {
+          "url": "assets/models/optimized/hanging_picture_frame_02.low.glb",
+          "bytes": 80868,
+          "sha256": "0f96c6149ae4b1541819c64a343fcc80eca5fe5a8a84307ba9a8e971bf401d00",
+          "textureLimit": 512,
+          "triangles": 2573
+        }
+      }
+    },
+    {
+      "id": "innerscene-haven-160-bed",
+      "kind": "bed",
+      "label": "Двуспальная кровать HAVEN 160",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0",
+      "download": "https://www.innerscene.com/api/library/haven-160-upholstered-oak-queen-bed-0d6b78d0/download",
+      "sourceSha256": "6f068d86529c2faf5231698b5155da052d1ee65e3caea8c457b3c73377dab82b",
+      "originalBytes": 13655968,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.784000039100647,
+        "y": 1.1099999845027924,
+        "z": 2.2434632666409016
+      },
+      "dimensions": {
+        "x": 1.6,
+        "y": 1.12,
+        "z": 2.05
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Foot rail | solid oak is on +Z. Headboard | oak surround is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": -0.0027683917433023453,
+        "front": {
+          "node": "Foot rail | solid oak",
+          "minZ": 1.0540000386536121,
+          "maxZ": 1.1160000376403332
+        },
+        "back": {
+          "node": "Headboard | oak surround",
+          "minZ": -1.1245000250637531,
+          "maxZ": -1.0195000283420086
+        }
+      },
+      "materialNames": [
+        "Upholstery | muted sage weave",
+        "Oak | natural satin finish",
+        "Cotton | warm ivory percale",
+        "Cotton | subtle seam thread",
+        "Linen | warm natural flax",
+        "Felt | floor protection",
+        "Graphite | recessed hardware"
+      ],
+      "materialRoleBindings": {
+        "Upholstery | muted sage weave": "fabric",
+        "Oak | natural satin finish": "wood",
+        "Cotton | warm ivory percale": "fabric",
+        "Cotton | subtle seam thread": "preserve",
+        "Linen | warm natural flax": "fabric",
+        "Felt | floor protection": "preserve",
+        "Graphite | recessed hardware": "metal"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "sourceGeometry": {
+        "meshes": 48,
+        "primitives": 48,
+        "triangles": 164850
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-haven-160-bed.glb",
+          "bytes": 990528,
+          "sha256": "a3551e53df8bbf6ea9008b877877f1f8ddce969b3792cc56a9b331d635f0d210",
+          "textureLimit": 1024,
+          "meshes": 7,
+          "primitives": 7,
+          "triangles": 44505
+        },
+        "low": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-haven-160-bed.low.glb",
+          "bytes": 340612,
+          "sha256": "79cc4d6190218639c0825791ae32ca3ed5f77b44aceeb628d1598d7e9ade0ad9",
+          "textureLimit": 512,
+          "meshes": 7,
+          "primitives": 7,
+          "triangles": 23076
+        }
+      }
+    },
+    {
+      "id": "innerscene-two-door-wardrobe",
+      "kind": "wardrobe",
+      "label": "Двустворчатый шкаф",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/two-door-wardrobe-original-interior-furnishing-34cd4585",
+      "download": "https://www.innerscene.com/api/library/two-door-wardrobe-original-interior-furnishing-34cd4585/download",
+      "sourceSha256": "465801ff4cbfb7a14dada32029c8b0612e77b66f0d9dd37a7c6b4d1ed827fb41",
+      "originalBytes": 412616,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/two-door-wardrobe-original-interior-furnishing-34cd4585",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.2000000476837158,
+        "y": 2.100000048056245,
+        "z": 0.6740000210702419
+      },
+      "dimensions": {
+        "x": 1.35,
+        "y": 2.1,
+        "z": 0.58
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Cabinet handle is on +Z. Cabinet back is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": 0.03699999861419201,
+        "front": {
+          "node": "Cabinet handle",
+          "minZ": 0.35600000992417336,
+          "maxZ": 0.374000009149313
+        },
+        "back": {
+          "node": "Cabinet back",
+          "minZ": -0.2999999960884452,
+          "maxZ": -0.28399999532848597
+        }
+      },
+      "materialNames": [
+        "Warm painted timber",
+        "Brushed warm brass",
+        "Original oak grain"
+      ],
+      "materialRoleBindings": {
+        "Warm painted timber": "cabinet",
+        "Brushed warm brass": "metal",
+        "Original oak grain": "wood"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "sourceGeometry": {
+        "meshes": 22,
+        "primitives": 22,
+        "triangles": 5032
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-two-door-wardrobe.glb",
+          "bytes": 73304,
+          "sha256": "b93555cebbca4de47d7b24f518c1a5a022174be5b02170f2a028dea7c87cdd85",
+          "textureLimit": 1024,
+          "meshes": 3,
+          "primitives": 3,
+          "triangles": 5032
+        },
+        "low": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-two-door-wardrobe.low.glb",
+          "bytes": 66168,
+          "sha256": "6448b419eee0c0dae95169432c3f04c9d69a6aa75b2cb7f8094236ece20fbf57",
+          "textureLimit": 512,
+          "meshes": 3,
+          "primitives": 3,
+          "triangles": 3268
+        }
+      }
+    },
+    {
+      "id": "innerscene-filled-bookshelf",
+      "kind": "bookcase",
+      "label": "Книжный стеллаж с книгами",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-medium-original-interior-furnishing-71edbaa9",
+      "download": "https://www.innerscene.com/api/library/filled-bookshelf-medium-original-interior-furnishing-71edbaa9/download",
+      "sourceSha256": "cdf7bf88ebbcdafcdc4ba519f5892444a0192e6a03a9f39bebe441078ad76d10",
+      "originalBytes": 1208620,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-medium-original-interior-furnishing-71edbaa9",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.000000024214387,
+        "y": 1.7999999765306711,
+        "z": 0.3199999928474426
+      },
+      "dimensions": {
+        "x": 1.2,
+        "y": 1.85,
+        "z": 0.32
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Book spine is on +Z. Cabinet back is on -Z. Runtime yaw correction is 0°.",
+        "centerZ": 0,
+        "front": {
+          "node": "Book spine",
+          "minZ": 0.132000005338341,
+          "maxZ": 0.13800000539049506
+        },
+        "back": {
+          "node": "Cabinet back",
+          "minZ": -0.15999999549239874,
+          "maxZ": -0.14399999473243952
+        }
+      },
+      "materialNames": [
+        "Original blue_fabric upholstery",
+        "Original rust upholstery",
+        "Original sage upholstery",
+        "Original cream upholstery",
+        "Original walnut grain",
+        "Brushed warm brass",
+        "Original oak grain",
+        "Warm painted timber",
+        "Unprinted cream pages"
+      ],
+      "materialRoleBindings": {
+        "Original blue_fabric upholstery": "preserve",
+        "Original rust upholstery": "preserve",
+        "Original sage upholstery": "preserve",
+        "Original cream upholstery": "preserve",
+        "Original walnut grain": "wood",
+        "Brushed warm brass": "metal",
+        "Original oak grain": "wood",
+        "Warm painted timber": "preserve",
+        "Unprinted cream pages": "preserve"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "sourceGeometry": {
+        "meshes": 459,
+        "primitives": 459,
+        "triangles": 7092
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-filled-bookshelf.glb",
+          "bytes": 147300,
+          "sha256": "0cd3996266067de33b964d05844921ad8ef860fb79afc4a945d21b1a3a590343",
+          "textureLimit": 1024,
+          "meshes": 9,
+          "primitives": 9,
+          "triangles": 7092
+        },
+        "low": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-filled-bookshelf.low.glb",
+          "bytes": 117632,
+          "sha256": "a943a6900799abb9fe957ce1c9991aae7b6d25a4dfd6ec788fb4e7f6946dec6c",
+          "textureLimit": 256,
+          "meshes": 9,
+          "primitives": 9,
+          "triangles": 7092
+        }
+      }
+    },
+    {
+      "id": "innerscene-entry-140-bench",
+      "kind": "bench",
+      "label": "Скамья с корзинами ENTRY 140",
+      "provider": "Innerscene",
+      "creator": "Innerscene",
+      "source": "https://www.innerscene.com/tools/library/3d-parts/entry-140-mudroom-bench-bacf7f7f",
+      "download": "https://www.innerscene.com/api/library/entry-140-mudroom-bench-bacf7f7f/download",
+      "sourceSha256": "5c708c58189c37047cc95d1c75f8cb6729061354f64b7fa5681597b9301f1857",
+      "originalBytes": 2341980,
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": [
+        "https://www.innerscene.com/tools/library/3d-parts/entry-140-mudroom-bench-bacf7f7f",
+        "https://www.innerscene.com/tools/library/terms"
+      ],
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "nativeDimensions": {
+        "x": 1.453999999910593,
+        "y": 0.5811470746994019,
+        "z": 0.47299999836832285
+      },
+      "dimensions": {
+        "x": 0.9,
+        "y": 0.46,
+        "z": 0.35
+      },
+      "authoredFront": "+Z",
+      "yawCorrection": 0,
+      "orientationVerification": {
+        "method": "World-space bounds of exact named source geometry before batching",
+        "authoredFront": "+Z",
+        "notes": "Basket | horizontal front rim is on +Z. Runtime yaw correction is 0°.",
+        "centerZ": 0.004500000271946192,
+        "front": {
+          "node": "Basket | horizontal front rim",
+          "minZ": 0.1945000048726797,
+          "maxZ": 0.2075000051409006
+        }
+      },
+      "materialNames": [
+        "Graphite | powder-coated steel",
+        "Nickel | brushed hardware",
+        "Oak | satin open-pore finish",
+        "Elastomer | pads and recesses",
+        "Sage_Linen | tactile finish"
+      ],
+      "materialRoleBindings": {
+        "Graphite | powder-coated steel": "metal",
+        "Nickel | brushed hardware": "metal",
+        "Oak | satin open-pore finish": "wood",
+        "Elastomer | pads and recesses": "preserve",
+        "Sage_Linen | tactile finish": "fabric"
+      },
+      "modifications": [
+        "joined compatible static mesh primitives by authored material",
+        "welded duplicate vertices",
+        "embedded WebP PBR textures at 1024px / 512px",
+        "bounded geometric simplification",
+        "calibrated placement envelope in metres",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "sourceGeometry": {
+        "meshes": 62,
+        "primitives": 62,
+        "triangles": 15472
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-entry-140-bench.glb",
+          "bytes": 666820,
+          "sha256": "756eed7bbba151dd3e5bcc3a26978b89ffdd8e03202df762f88871821f2320ea",
+          "textureLimit": 1024,
+          "meshes": 5,
+          "primitives": 5,
+          "triangles": 12062
+        },
+        "low": {
+          "url": "assets/models/optimized/bedroom-set/innerscene-entry-140-bench.low.glb",
+          "bytes": 439132,
+          "sha256": "dc60780241463ce34f3af9b454fb95a97b6885dee808f47b7683928cc4393dc5",
+          "textureLimit": 512,
+          "meshes": 5,
+          "primitives": 5,
+          "triangles": 5872
+        }
+      }
+    },
+    {
+      "id": "pencilart-scopia-kitchen",
+      "kind": "cabinet",
+      "label": "Кухня с варочной панелью и мойкой",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 2.4,
+        "y": 2.15,
+        "z": 0.6
+      },
+      "nativeDimensions": {
+        "x": 2.4,
+        "y": 2.15,
+        "z": 0.6
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Pencilart handles and Scopia hood controls lie on the positive-Z side.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.sweethome3d.com/free-3d-models/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip",
+      "sourceSha256": "25342f7e41f92683a757ba42f4edc50207db09b30941f9615bee104def5440e5",
+      "creator": "Pencilart; Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "assembled separately licensed original modules into a 2.4 m kitchen run",
+        "smoothed and simplified dense cabinet hardware",
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "originalBytes": 707115,
+      "sourceComponents": [
+        {
+          "id": "3DrawerCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip",
+          "sha256": "25342f7e41f92683a757ba42f4edc50207db09b30941f9615bee104def5440e5",
+          "bytes": 67204,
+          "sourceBounds": {
+            "min": [
+              -2.13196,
+              -3.46604,
+              -2.06925
+            ],
+            "max": [
+              1.79305,
+              2.94324,
+              4.35961
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "kitchenSinkWithMarble",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/kitchenSinkWithMarble.zip",
+          "sha256": "8bee3876f2588b2cbc8da7c7fdd19b3e1a238736fc8cc32888ae670d6bfc5936",
+          "bytes": 443061,
+          "sourceBounds": {
+            "min": [
+              -1.7613,
+              -2.0128,
+              -1.224
+            ],
+            "max": [
+              1.9057,
+              3.2726,
+              1.5734
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "2DoorLowerCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorLowerCabinet.zip",
+          "sha256": "f9186749c2b985df060eb850a47c06ed3117162212db917ff8424f84793f185f",
+          "bytes": 83705,
+          "sourceBounds": {
+            "min": [
+              -3.4887,
+              -3.7782,
+              -3.2648
+            ],
+            "max": [
+              3.8049,
+              2.7602,
+              2.3757
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "2DoorUpperCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorUpperCabinet.zip",
+          "sha256": "3aa47f0ed54ce4efb926bd941f79ab7eee24f50a3caee657b06b52df466ce314",
+          "bytes": 49187,
+          "sourceBounds": {
+            "min": [
+              -1.9512,
+              -2.7175,
+              -2.0977
+            ],
+            "max": [
+              4.7949,
+              3.2778,
+              1.8294
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "kitchenHood",
+          "creator": "Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/kitchenHood.zip",
+          "sha256": "312227f6b82758101523655235bb8c4b6148f7faf29b22c3663996ce83e2ae5d",
+          "bytes": 31647,
+          "sourceBounds": {
+            "min": [
+              -29.9,
+              -7.2,
+              -25
+            ],
+            "max": [
+              29.9,
+              7.1,
+              26.418
+            ],
+            "units": "cm"
+          }
+        },
+        {
+          "id": "induction-cooker-4-zones",
+          "creator": "Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/induction-cooker-4-zones.zip",
+          "sha256": "40136b7754dfb7e234b96a721fda53e8fe2256be36e2a7ff2611312bc65f7de5",
+          "bytes": 32311,
+          "sourceBounds": {
+            "min": [
+              -27.999998,
+              -0.2,
+              -24.749998
+            ],
+            "max": [
+              28.000002,
+              0.2,
+              24.750004
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/fixture-set/pencilart-scopia-kitchen.glb",
+          "bytes": 363016,
+          "sha256": "3f1c5ed94347d27a75678c63b9d2fce106a09cc57e649beaccc502481897dd30",
+          "textureLimit": 1024,
+          "triangles": 47431
+        },
+        "low": {
+          "url": "assets/models/optimized/fixture-set/pencilart-scopia-kitchen.low.glb",
+          "bytes": 267472,
+          "sha256": "d99ac9b9f362f93f37707afdb0559d1660a1378da40eefe3ddb851979f012989",
+          "textureLimit": 512,
+          "triangles": 29814
+        }
+      }
+    },
+    {
+      "id": "scopia-vanity",
+      "kind": "vanity",
+      "label": "Тумба с раковиной и зеркалом",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.75,
+        "y": 1.9,
+        "z": 0.5
+      },
+      "nativeDimensions": {
+        "x": 1.07093,
+        "y": 2.07855,
+        "z": 0.38498
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Drawer hardware and the mirror face point toward +Z, faucet and mirror backing toward −Z.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.sweethome3d.com/free-3d-models/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip",
+      "sourceSha256": "2806dbb62ebb18b856d985f736ec7ae4292245fc57620cbe6c00896edf429b7d",
+      "creator": "Scopia Visual Interfaces Systems, s.l.",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier",
+        "isolated original forward-facing mirror glass in its own node and adjusted timber finish",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "originalBytes": 200844,
+      "sourceComponents": [
+        {
+          "id": "bathroom_vanity",
+          "creator": "Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip",
+          "sha256": "2806dbb62ebb18b856d985f736ec7ae4292245fc57620cbe6c00896edf429b7d",
+          "bytes": 200844,
+          "sourceBounds": {
+            "min": [
+              -50.775,
+              -81.531,
+              -17.196
+            ],
+            "max": [
+              56.318,
+              126.324,
+              21.302
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "mirrorBounds": {
+        "min": [
+          -0.21098367869853973,
+          1.1180158853530884,
+          -0.23727206885814667
+        ],
+        "max": [
+          0.21098367869853973,
+          1.8468085527420044,
+          -0.23727206885814667
+        ]
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/fixture-set/scopia-vanity.glb",
+          "bytes": 102564,
+          "sha256": "ad0a2673afce5f7613252f7deb5b6fc498159dffb0b425c7001399e14f80b579",
+          "textureLimit": 1024,
+          "triangles": 19126
+        },
+        "low": {
+          "url": "assets/models/optimized/fixture-set/scopia-vanity.low.glb",
+          "bytes": 77404,
+          "sha256": "a89c6dd3604f2a1ec11250d8734623f81c8aa0edcf09031a37034249c218fb10",
+          "textureLimit": 512,
+          "triangles": 12046
+        }
+      }
+    },
+    {
+      "id": "hoff-shower-cabin",
+      "kind": "shower",
+      "label": "Душевая кабина с прозрачным стеклом",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.9,
+        "y": 2.05,
+        "z": 0.9
+      },
+      "nativeDimensions": {
+        "x": 0.9,
+        "y": 1.99,
+        "z": 0.900001
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Fittings attach on the minimum-Z rear plane; sliding glass and entry face +Z.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://sourceforge.net/p/sweethome3d/d-models/370/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip",
+      "sourceSha256": "d246173f10ab4a0a53011acd40e23a0169b7af6bfe4e34f7bbc6052878baf405",
+      "creator": "Ola-Kristian HOFF",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "originalBytes": 18369,
+      "sourceComponents": [
+        {
+          "id": "shower_cabin",
+          "creator": "Ola-Kristian HOFF",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://sourceforge.net/p/sweethome3d/d-models/370/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip",
+          "sha256": "d246173f10ab4a0a53011acd40e23a0169b7af6bfe4e34f7bbc6052878baf405",
+          "bytes": 18369,
+          "sourceBounds": {
+            "min": [
+              2.000002,
+              -0.000016,
+              1.189833
+            ],
+            "max": [
+              92,
+              199,
+              91.189896
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/fixture-set/hoff-shower-cabin.glb",
+          "bytes": 15220,
+          "sha256": "369c96a2d6c94ff963f4be978c888d525c2c989e87ff21c2e47079ad1c6c3fb0",
+          "textureLimit": 1024,
+          "triangles": 1402
+        },
+        "low": {
+          "url": "assets/models/optimized/fixture-set/hoff-shower-cabin.low.glb",
+          "bytes": 13828,
+          "sha256": "bfde34e66ca2c94b8577c34d786a9ca7251e856118d36fda15b015707c938b75",
+          "textureLimit": 512,
+          "triangles": 1060
+        }
+      }
+    },
+    {
+      "id": "jay-hardy-toilet",
+      "kind": "toilet",
+      "label": "Керамический унитаз",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.42,
+        "y": 0.766,
+        "z": 0.58
+      },
+      "nativeDimensions": {
+        "x": 0.41252,
+        "y": 0.76579,
+        "z": 0.54386
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Bowl protrudes toward +Z, tall cistern sits on the minimum-Z rear side.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.blendswap.com/blend/24948",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip",
+      "sourceSha256": "0a98c4b1137acf93c62d1a3b5b064ed7a1196576edff5e3182ccf6546ea72e91",
+      "creator": "Jay-Artist (Jay Hardy)",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier",
+        "Draco mesh compression with original triangle count and WebP PBR textures"
+      ],
+      "originalBytes": 153637,
+      "sourceComponents": [
+        {
+          "id": "toilets_unit_jay_hardy",
+          "creator": "Jay-Artist (Jay Hardy)",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.blendswap.com/blend/24948",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip",
+          "sha256": "0a98c4b1137acf93c62d1a3b5b064ed7a1196576edff5e3182ccf6546ea72e91",
+          "bytes": 153637,
+          "sourceBounds": {
+            "min": [
+              -20.318,
+              0.154,
+              0.42
+            ],
+            "max": [
+              20.934,
+              76.733,
+              54.806
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/optimized/fixture-set/jay-hardy-toilet.glb",
+          "bytes": 116552,
+          "sha256": "e8f3824557f656bca77e8f558c26e78a9662dbf287e130ae92748e32a266b504",
+          "textureLimit": 1024,
+          "triangles": 30470
+        },
+        "low": {
+          "url": "assets/models/optimized/fixture-set/jay-hardy-toilet.low.glb",
+          "bytes": 83940,
+          "sha256": "e5f1857b22f91eef2d00db5969936c0ce2e39eae2ba0f25ccfbb9d350d4b56e3",
+          "textureLimit": 512,
+          "triangles": 18891
+        }
+      }
+    }
+  ]
+}

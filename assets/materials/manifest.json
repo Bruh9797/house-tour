@@ -1,0 +1,746 @@
+{
+  "version": 1,
+  "provider": "Poly Haven",
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "api": "https://api.polyhaven.com",
+  "userAgent": "HouseTourEngineAssetPipeline/0.2",
+  "packing": {
+    "orm": {
+      "r": "ambient occlusion",
+      "g": "roughness",
+      "b": "metalness = 0"
+    },
+    "normalConvention": "OpenGL +Y",
+    "sourceDimensionsUnit": "millimetres"
+  },
+  "quality": {
+    "low": 256,
+    "medium": 512,
+    "high": 1024
+  },
+  "materials": [
+    {
+      "id": "oak",
+      "sourceId": "oak_wood_planks",
+      "name": "Oak Wood Planks",
+      "sourcePage": "https://polyhaven.com/a/oak_wood_planks",
+      "authors": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        1.2,
+        1.2
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg",
+          "md5": "e9e25ac7abcc482f73214fda23e2de25",
+          "sha256": "f715ed3e4346e94f971ef8dd61221ff6cc774886c20f65381e01e1dc0bb0a634",
+          "bytes": 696814
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.png",
+          "md5": "46df51c08e38f09e40a0f84e2b810b66",
+          "sha256": "7d6b3a8a4982e3adaad8ddcf69b4a41ec5d30c76a4d52172c8176a1bc8a6790c",
+          "bytes": 4910752
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/oak_wood_planks/oak_wood_planks_rough_1k.png",
+          "md5": "ba215b6a27dc1e40601a9b8592615cfa",
+          "sha256": "b6e23346b1e2e28e904b8ef0ea439bea0f59cb560d545a09700d1d2532fef75b",
+          "bytes": 1954112
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/oak_wood_planks/oak_wood_planks_ao_1k.png",
+          "md5": "77e203fd44089a83c15695371d67e38f",
+          "sha256": "59713fd7090f121de4eb6c2fdbcaeabb5801726273e5f7217219f898b3827e41",
+          "bytes": 1860004
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/oak/256/basecolor.webp",
+            "bytes": 6826,
+            "sha256": "0a29b8c36a0693332879ed7ef58cd13ec8b7519903ceb7994280c74d9b04fb1e",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/oak/256/normal.webp",
+            "bytes": 23130,
+            "sha256": "30b07262560211b10bdf577f7c3e993d2c70eb4277f72d449c72e136cd5c86cf",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/oak/256/orm.webp",
+            "bytes": 36954,
+            "sha256": "1471ad7e9ecf74d08db96ee516d5030b1bb72558b4116d66160e377beff903aa",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/oak/512/basecolor.webp",
+            "bytes": 34342,
+            "sha256": "2958e1bcb3290c2bcfa750806a4c3f90e576d2f2db0f96f7b9fb96bdc53d6458",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/oak/512/normal.webp",
+            "bytes": 117064,
+            "sha256": "6757af9c991ecc6780e71d67a2f9cc4364bf72495fc2bbbefd2730cdb56f79a7",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/oak/512/orm.webp",
+            "bytes": 169396,
+            "sha256": "f1bcf8df7f62f0a51bb02367e01a471718aae5e303ed350767a57ebfa840ea5a",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/oak/1024/basecolor.webp",
+            "bytes": 150944,
+            "sha256": "24bc556f7e9e404ed836a14f8bee20679e7db8c2fc3f8591131c362e0e2c0819",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/oak/1024/normal.webp",
+            "bytes": 376868,
+            "sha256": "6a81a447538fb08770b8bb6d323ba71e92799412f19984f7c58d231118ec4e7d",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/oak/1024/orm.webp",
+            "bytes": 803892,
+            "sha256": "0477cd96d0a2e0d347ac7b94044520bd1b710a2b1f9bf1ab8f61a45c9bd9159f",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "walnut",
+      "sourceId": "american_walnut_veneer",
+      "name": "American Walnut Veneer",
+      "sourcePage": "https://polyhaven.com/a/american_walnut_veneer",
+      "authors": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        1,
+        1
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_diff_1k.jpg",
+          "md5": "748b39ed2ba9dce314104055f18837f0",
+          "sha256": "10d983003bb686db4af3d35d91197fdb6144dcd15d3dcea2ef315600f51b1af5",
+          "bytes": 579182
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/american_walnut_veneer/american_walnut_veneer_nor_gl_1k.png",
+          "md5": "214260771b7db1f688f8b0fe7329ecde",
+          "sha256": "d2c843d8486795419aee8cd9e6cd2fe5bfbbccb47bbc965d5c7314c5c2ee4d1b",
+          "bytes": 4811182
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/american_walnut_veneer/american_walnut_veneer_rough_1k.png",
+          "md5": "603555abf15cfeb7ad8cf73a8f405188",
+          "sha256": "189fe09d21018a7550c9205890b8e12c7d3f616ed3e90d9b0c5538ef726f5325",
+          "bytes": 1873708
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/american_walnut_veneer/american_walnut_veneer_ao_1k.png",
+          "md5": "8a5e93a4ed3298dc4a7d9c8a1473f104",
+          "sha256": "93bcbc916b53c6cbfd37d0b7eb6e402d8f5fad3d9a54b2540e47be51815b1aca",
+          "bytes": 1834166
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/walnut/256/basecolor.webp",
+            "bytes": 3128,
+            "sha256": "dcb91b6cbd6116145360bb3da1a2201d7c2f73bb98c58c7255e989048b831b29",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/walnut/256/normal.webp",
+            "bytes": 24872,
+            "sha256": "4355a93140cbe6bf39c64a3dbe86390fe9eb2948829605c29f15923544c72122",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/walnut/256/orm.webp",
+            "bytes": 33990,
+            "sha256": "38e1aeff8a8082c82f458691bde52824327ba9fb63f9dddcf70e1681a1a13478",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/walnut/512/basecolor.webp",
+            "bytes": 18710,
+            "sha256": "c44ba477d68011386bcb0d8742c65781eb9329fb66f330301c418132b8166424",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/walnut/512/normal.webp",
+            "bytes": 116810,
+            "sha256": "0765b8f6ca88a3af49c250957c999e2649f48d15c550e59c98f607f16d76164e",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/walnut/512/orm.webp",
+            "bytes": 139194,
+            "sha256": "0760c66f7613d780437cec22b1681f5e0ccf5916a3596604a0e30d181dd41532",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/walnut/1024/basecolor.webp",
+            "bytes": 101646,
+            "sha256": "aced3251aaac93df9ffd59c3a7edd811a3c9ef84d354964ce209319d078fc4d8",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/walnut/1024/normal.webp",
+            "bytes": 512448,
+            "sha256": "ed0221b5c6304901303cfad2ef60633b54beba564a7a7552c0d8feb3194707b1",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/walnut/1024/orm.webp",
+            "bytes": 589954,
+            "sha256": "667c095a1e4eb1ca2100db8165bff0fb155d7b2edfa7a6cd6a75104f1abfa273",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "plaster",
+      "sourceId": "painted_plaster_wall",
+      "name": "Painted Plaster Wall",
+      "sourcePage": "https://polyhaven.com/a/painted_plaster_wall",
+      "authors": {
+        "Amal Kumar": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        2,
+        2
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/painted_plaster_wall/painted_plaster_wall_diff_1k.jpg",
+          "md5": "15ba8c1f63a5ab412b1eabe31728540a",
+          "sha256": "440310f05af089f2c93353167573403cbc3f805948203237b5d26431eeb9e19c",
+          "bytes": 686726
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_nor_gl_1k.png",
+          "md5": "a040e68bcbc18ce5f9bb84649c877d01",
+          "sha256": "dfc363188b3290091601337dc1041e491b3fee5becab82f21ea219b783f12e67",
+          "bytes": 5688118
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_rough_1k.png",
+          "md5": "d83a79ebf1c0a51f83c032a9ec87d435",
+          "sha256": "b8a994488c9d868fb007340492fe654596d10d79c9cda27fe679965b056fdbe1",
+          "bytes": 1678277
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/painted_plaster_wall/painted_plaster_wall_ao_1k.png",
+          "md5": "66611da5c54cf56968ec395219930fb7",
+          "sha256": "49763f461d752ded2828f850f78ac9db55129e7ec6e626760915debcd799c5a0",
+          "bytes": 1674527
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/plaster/256/basecolor.webp",
+            "bytes": 2774,
+            "sha256": "2a3d627008e884a284c844e49255383da46ceaae6d646405a5c14a4ff6f4a2b8",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/plaster/256/normal.webp",
+            "bytes": 39780,
+            "sha256": "beea1eb0541c97bd38c19bd1376abf23d5b085bc1cd46312cdba43e6dabb4105",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/plaster/256/orm.webp",
+            "bytes": 28454,
+            "sha256": "1f74af3834874153df51bf7b0de420d8a6ffbcb1ade2dc2b01c376bec0aece11",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/plaster/512/basecolor.webp",
+            "bytes": 18494,
+            "sha256": "8b5e110f8a30700635855709530d78c57d2b68a9aca159ae8ce1a2a828a9f981",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/plaster/512/normal.webp",
+            "bytes": 204256,
+            "sha256": "5dbfddb9b4adda05f068641a98e312670c00820e3f33eb9a80be9b78efd8db33",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/plaster/512/orm.webp",
+            "bytes": 113752,
+            "sha256": "b039cbae1af9074bbc85bf22eb6005db6b2383fccc5ee8d666e9ef90f1b86443",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/plaster/1024/basecolor.webp",
+            "bytes": 190940,
+            "sha256": "0d12a371a0fd95a222e2009a481bfd3f714b186c06c4ed4619455b778f671214",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/plaster/1024/normal.webp",
+            "bytes": 1037520,
+            "sha256": "dbd231a88af7d8e18cc2281cee06ebc68ad5b198692f20a4d4cac5e04c43ba1a",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/plaster/1024/orm.webp",
+            "bytes": 513802,
+            "sha256": "3ce6c1b0374ed0cfc9851e2d91aa62b97d144f1b325f015f3a13faef1f2ec3d3",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "tile",
+      "sourceId": "interior_tiles",
+      "name": "Interior Tiles",
+      "sourcePage": "https://polyhaven.com/a/interior_tiles",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        1.9,
+        1.9
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_diff_1k.jpg",
+          "md5": "94ba3714450bb6bbe6a57c9a26e8dac5",
+          "sha256": "f267c4357e629f5ca2ab86f30da4fb0ae8c655a566cec6d81278df8d78dcca4a",
+          "bytes": 694562
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/interior_tiles/interior_tiles_nor_gl_1k.png",
+          "md5": "3b5f111a2685f0e4d6ccb15ca32d4648",
+          "sha256": "3b2e393509dc0229503734bc48b870dff731bec601d5e546044484dadc40a3f2",
+          "bytes": 4861040
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/interior_tiles/interior_tiles_rough_1k.png",
+          "md5": "69aa6339f6bcd9022d1cf9e0873bc3d9",
+          "sha256": "5b0edcc8ec6ae5aa35236c5d6b5d4b925123841e68868c3d8e01c7b25ee815d3",
+          "bytes": 1787176
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/interior_tiles/interior_tiles_ao_1k.png",
+          "md5": "6aec82fe72900fd3a0658d823e51ab3f",
+          "sha256": "e76d2d172793d840b3e7a353be9d95fc9993952e2fe4c7bbabd943cf56721c9d",
+          "bytes": 1509475
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/tile/256/basecolor.webp",
+            "bytes": 7780,
+            "sha256": "2caad09701547576a12e2d5f675ed7a4cfce28a198c55c40b7b41328255d5661",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/tile/256/normal.webp",
+            "bytes": 24546,
+            "sha256": "19d4352f7f738fdffca68aafe4be589c5bd0a445dfaa20f6218150f659f52b8e",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/tile/256/orm.webp",
+            "bytes": 27960,
+            "sha256": "08f24c63261fd18a51b97bdf7bfbaf12af7906e0e5720f42a2e3872b6146edf7",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/tile/512/basecolor.webp",
+            "bytes": 26566,
+            "sha256": "86a906a5b4240b3d7b04fde655bd739b31bd20b6143eea95108ac31dfd9659ab",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/tile/512/normal.webp",
+            "bytes": 114124,
+            "sha256": "a19e7540e8b495add63c961308e2f0fd32cd889c1354e6ed7cc3275c8971eccc",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/tile/512/orm.webp",
+            "bytes": 112626,
+            "sha256": "75935d313d06e3dda9521cf957ec340e79eb59b20ee4991c455d46ca1511ee4d",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/tile/1024/basecolor.webp",
+            "bytes": 131270,
+            "sha256": "b553807cd87361ff816af815ab070cbf654425485b5c2195559f36fcdf8c2eed",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/tile/1024/normal.webp",
+            "bytes": 451272,
+            "sha256": "0b37746a6d05a79222fbb29dc2f06a1a76af5b04186c87ba8cadb55a45d1accd",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/tile/1024/orm.webp",
+            "bytes": 449442,
+            "sha256": "0654ae06c264d5c44e04d77d8bbcce0ffea7d9431c04869156f608e872ccba3a",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "stone",
+      "sourceId": "stone_tiles_02",
+      "name": "Stone Tiles 02",
+      "sourcePage": "https://polyhaven.com/a/stone_tiles_02",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        2,
+        2
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_diff_1k.jpg",
+          "md5": "8d2ebfc3505efbb610aa5010d38d2df8",
+          "sha256": "687ef4a6cc07fb680352cf26b0a2a6256d4c18d8084dcd59ac739bc509296e18",
+          "bytes": 817710
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/stone_tiles_02/stone_tiles_02_nor_gl_1k.png",
+          "md5": "876bd6329f465bf4d095275ef5fbe1a9",
+          "sha256": "4c64bb948b480e2f6bfaa129c09807685ab393f5d72b3ce513a749dd1750cfee",
+          "bytes": 5543587
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/stone_tiles_02/stone_tiles_02_rough_1k.png",
+          "md5": "2645ff33230749a464fe67a08e39acd0",
+          "sha256": "2c7deb01bd9f59ee95dc893e356dfc70804a5fff2a3b3a12e3b5f82627c0001e",
+          "bytes": 1769963
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/stone_tiles_02/stone_tiles_02_ao_1k.png",
+          "md5": "b310058bc46cd9ac4b6a10f9a437f139",
+          "sha256": "812e1fd1de1cfa44e25ff01a59bd610551e6b3ff04b13c0ab1410fc23cccd1cb",
+          "bytes": 1407937
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/stone/256/basecolor.webp",
+            "bytes": 12072,
+            "sha256": "35f7f0ad2a339be2ae089fef08f7d511b180627e2c97bf3bdd7a26bcd2db76cd",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/stone/256/normal.webp",
+            "bytes": 69108,
+            "sha256": "542f0d385cd1b77e974f450c5940cba2efeb4df3d7ffba0ab2b8a28a715cb5dc",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/stone/256/orm.webp",
+            "bytes": 38898,
+            "sha256": "4334e5f468f5aec70d4192ec952116461adf2372b84a0344a3128693b1b6f1be",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/stone/512/basecolor.webp",
+            "bytes": 51358,
+            "sha256": "5410ef35eebf31f5f462c407a64280bfcb49ddb92366f7e0efbb43a96a492ee0",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/stone/512/normal.webp",
+            "bytes": 229372,
+            "sha256": "e248630fcf7be1f100d7611b61048bce50da3ad85730ba486005cad8d23a5464",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/stone/512/orm.webp",
+            "bytes": 149154,
+            "sha256": "576337dfe63b02d477b8720834100dcd3cd66bca8d2a2cc15c365c5750d533b7",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/stone/1024/basecolor.webp",
+            "bytes": 241444,
+            "sha256": "49a8a7b92bdf525798057473455718a5fae2b49e0199c945851371c805f3701b",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/stone/1024/normal.webp",
+            "bytes": 906234,
+            "sha256": "c21ff5211c47e13561fbe3a300a433ad2bced2b81667580abbec53229f8dac04",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/stone/1024/orm.webp",
+            "bytes": 583246,
+            "sha256": "a20c7bfbdf246c7928ebdae62a88ef373491a7ce4d996d0df36097b65bdf7141",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "fabric",
+      "sourceId": "cotton_jersey",
+      "name": "Cotton Jersey",
+      "sourcePage": "https://polyhaven.com/a/cotton_jersey",
+      "authors": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        0.2636,
+        0.2638
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+          "md5": "d2f4493fdd48634b50d40f810ce9deb7",
+          "sha256": "0f1b790e4087223275aaa6fdffdd46a556a26d2af72cd811acf72ba9c21ec1f6",
+          "bytes": 581360
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cotton_jersey/cotton_jersey_nor_gl_1k.png",
+          "md5": "919d63b888f8c495b34e8b261dc23f88",
+          "sha256": "d2d3bf79f2dd4214d8efa4c82bec9ce5ef409daea33b7d3add10d4fed08bb5a4",
+          "bytes": 5460045
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cotton_jersey/cotton_jersey_rough_1k.png",
+          "md5": "8f402095349668efe3a79d0352ee3d61",
+          "sha256": "4c44c3f0efa4d95ce9ee1c86aae12e6f3ac22a46b4c7ee9bc2c55804a7946c41",
+          "bytes": 1979369
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/cotton_jersey/cotton_jersey_ao_1k.png",
+          "md5": "7a0ed6f57435acf44ee2bdf24723ae78",
+          "sha256": "9b7f420fddb82cc2b51640cadbbae1e4e1b9d8f2dee47823dc8bc10c396204e2",
+          "bytes": 1898184
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/fabric/256/basecolor.webp",
+            "bytes": 396,
+            "sha256": "c7d25146448ae928269fd589863a67ec035fcaa8e6db3d7f705357ba90af41f0",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/fabric/256/normal.webp",
+            "bytes": 36530,
+            "sha256": "2911f3043a6d80909f61e2c05b1814409a7d8e4da1433c81820b8248bd1ba703",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/fabric/256/orm.webp",
+            "bytes": 28864,
+            "sha256": "2069945592ef78d2b67646ccd76caaf8c71303236a42cd0e345442bf50affd23",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/fabric/512/basecolor.webp",
+            "bytes": 2490,
+            "sha256": "6b4aff44d6f79a2b81c6044ef34356b66c31d5d90642156b93f709cae393485c",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/fabric/512/normal.webp",
+            "bytes": 127786,
+            "sha256": "54949a239b678b5041bdb45cb979b7688948fb005b85b856d6f7edf5a821ee7c",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/fabric/512/orm.webp",
+            "bytes": 153852,
+            "sha256": "2542718c350339659011ca63506b17539d4e3279fd9525492debd3f62e3bb3ff",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/fabric/1024/basecolor.webp",
+            "bytes": 75310,
+            "sha256": "eb5e2ec1201c1f94d43df49cca538eea7c7b1cb30f45aa344c0ebe487f86521c",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/fabric/1024/normal.webp",
+            "bytes": 665634,
+            "sha256": "7d7ed25e21f133a298df09299bad16386610817ba9cf124ab96030cdf8b5446c",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/fabric/1024/orm.webp",
+            "bytes": 845156,
+            "sha256": "ca0ad5ae28a7041340339bcd08a79bcf578ff274fdf458b410163d00393882ea",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    },
+    {
+      "id": "grass",
+      "sourceId": "leafy_grass",
+      "name": "Leafy Grass",
+      "sourcePage": "https://polyhaven.com/a/leafy_grass",
+      "authors": {
+        "Charlotte Baglioni": "All"
+      },
+      "license": "CC0-1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "repeatMeters": [
+        2,
+        2
+      ],
+      "sourceFiles": {
+        "basecolor": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+          "md5": "0dbc071e91d6905edfcfbe8eb785a1ab",
+          "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a",
+          "bytes": 1195394
+        },
+        "normal": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/leafy_grass/leafy_grass_nor_gl_1k.png",
+          "md5": "a98f306f4dafb1e956d562b78503e174",
+          "sha256": "7cba8d8a3cbd14663fd974b73ecebcbb42e0cc258d912867e9dd67a5582ca4d9",
+          "bytes": 6111876
+        },
+        "roughness": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/leafy_grass/leafy_grass_rough_1k.png",
+          "md5": "5dff12e1e81532a92d074e63473ab127",
+          "sha256": "3b2e89d11950b1ea33731514eff86ed211f4e2e7af3b4be4a2deb6bb8a1cba84",
+          "bytes": 2444449
+        },
+        "ao": {
+          "url": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/leafy_grass/leafy_grass_ao_1k.png",
+          "md5": "30333f7caa6a2984bf3fcea54b0f95b1",
+          "sha256": "529ecd598fd16824cfc67bfb5891709a5b323e0f627ca6ddfb44fe8e166489d1",
+          "bytes": 2018347
+        }
+      },
+      "variants": {
+        "256": {
+          "basecolor": {
+            "file": "assets/materials/grass/256/basecolor.webp",
+            "bytes": 24786,
+            "sha256": "ef8a2a5ba9600b9f9989b2da62bf82004a9691860cd7416f2aad9fbd86b234c0",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/grass/256/normal.webp",
+            "bytes": 95540,
+            "sha256": "2e1754b61f09a4afabad5969c30c4d098703abd3fd0ce5bfa82649a3ff527c80",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/grass/256/orm.webp",
+            "bytes": 46986,
+            "sha256": "0dcbb343fabe3672e7d4dff49d0b3a6253ce09ee0c5e9bafc4505bc2a63f349e",
+            "colorSpace": "linear"
+          }
+        },
+        "512": {
+          "basecolor": {
+            "file": "assets/materials/grass/512/basecolor.webp",
+            "bytes": 103056,
+            "sha256": "3b4d2373ded1ba6ffdd621b311e82d72c7eda815052bdd5331871038f48c99ae",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/grass/512/normal.webp",
+            "bytes": 419026,
+            "sha256": "2641518474ea8619478bf0ea9ea684e17a1f8f193f32897cff5a401adcea4f5a",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/grass/512/orm.webp",
+            "bytes": 192218,
+            "sha256": "d145cf9d2eff917454cdcc83b136f6c28dd10467c09199649061fcba1d05a74e",
+            "colorSpace": "linear"
+          }
+        },
+        "1024": {
+          "basecolor": {
+            "file": "assets/materials/grass/1024/basecolor.webp",
+            "bytes": 406372,
+            "sha256": "63127879f4e53a80e5c10004d6417de514d90b9c4ecb2f45ae0114285894a272",
+            "colorSpace": "srgb"
+          },
+          "normal": {
+            "file": "assets/materials/grass/1024/normal.webp",
+            "bytes": 1830888,
+            "sha256": "5c1e8f2b94b499193bc59f9d7d9ee22a38bb499b586112a365aa6a3f111dff20",
+            "colorSpace": "linear"
+          },
+          "orm": {
+            "file": "assets/materials/grass/1024/orm.webp",
+            "bytes": 826346,
+            "sha256": "c7bfdd13ec5b1c0fc9cfe09d912b5aa36da37646fc74ac9928dccf8ae2c7ab0f",
+            "colorSpace": "linear"
+          }
+        }
+      }
+    }
+  ]
+}

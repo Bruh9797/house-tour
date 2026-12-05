@@ -1,0 +1,516 @@
+{
+  "id": "nordic-100",
+  "name": "Скандинавия · 100",
+  "version": "1.0",
+  "units": "m",
+  "defaultCeilingHeight": 2.8,
+  "floors": [
+    {
+      "id": "ground",
+      "elevation": 0,
+      "rooms": [
+        {
+          "id": "bedroom-1",
+          "name": "Спальня хозяев",
+          "category": "bedroom",
+          "polygon": [
+            {
+              "x": 0,
+              "z": 0
+            },
+            {
+              "x": 4.4,
+              "z": 0
+            },
+            {
+              "x": 4.4,
+              "z": 4.5
+            },
+            {
+              "x": 0,
+              "z": 4.5
+            },
+            {
+              "x": 0,
+              "z": 0
+            }
+          ],
+          "floorMaterial": "oak",
+          "ceilingMaterial": "plaster"
+        },
+        {
+          "id": "bedroom-2",
+          "name": "Детская",
+          "category": "bedroom",
+          "polygon": [
+            {
+              "x": 0,
+              "z": 4.5
+            },
+            {
+              "x": 4.4,
+              "z": 4.5
+            },
+            {
+              "x": 4.4,
+              "z": 8
+            },
+            {
+              "x": 0,
+              "z": 8
+            },
+            {
+              "x": 0,
+              "z": 4.5
+            }
+          ],
+          "floorMaterial": "oak",
+          "ceilingMaterial": "plaster"
+        },
+        {
+          "id": "bathroom",
+          "name": "Ванная",
+          "category": "bathroom",
+          "polygon": [
+            {
+              "x": 0,
+              "z": 8
+            },
+            {
+              "x": 4.4,
+              "z": 8
+            },
+            {
+              "x": 4.4,
+              "z": 10
+            },
+            {
+              "x": 0,
+              "z": 10
+            },
+            {
+              "x": 0,
+              "z": 8
+            }
+          ],
+          "floorMaterial": "stone",
+          "ceilingMaterial": "plaster"
+        },
+        {
+          "id": "hallway",
+          "name": "Холл",
+          "category": "hallway",
+          "polygon": [
+            {
+              "x": 4.4,
+              "z": 0
+            },
+            {
+              "x": 5.8,
+              "z": 0
+            },
+            {
+              "x": 5.8,
+              "z": 10
+            },
+            {
+              "x": 4.4,
+              "z": 10
+            },
+            {
+              "x": 4.4,
+              "z": 0
+            }
+          ],
+          "floorMaterial": "oak",
+          "ceilingMaterial": "plaster"
+        },
+        {
+          "id": "kitchen",
+          "name": "Кухня и столовая",
+          "category": "kitchen",
+          "polygon": [
+            {
+              "x": 5.8,
+              "z": 0
+            },
+            {
+              "x": 10,
+              "z": 0
+            },
+            {
+              "x": 10,
+              "z": 3.8
+            },
+            {
+              "x": 8.2,
+              "z": 3.8
+            },
+            {
+              "x": 8.2,
+              "z": 3.2
+            },
+            {
+              "x": 5.8,
+              "z": 3.2
+            },
+            {
+              "x": 5.8,
+              "z": 0
+            }
+          ],
+          "floorMaterial": "oak",
+          "ceilingMaterial": "plaster"
+        },
+        {
+          "id": "living",
+          "name": "Гостиная",
+          "category": "living",
+          "polygon": [
+            {
+              "x": 5.8,
+              "z": 3.2
+            },
+            {
+              "x": 8.2,
+              "z": 3.2
+            },
+            {
+              "x": 8.2,
+              "z": 3.8
+            },
+            {
+              "x": 10,
+              "z": 3.8
+            },
+            {
+              "x": 10,
+              "z": 10
+            },
+            {
+              "x": 5.8,
+              "z": 10
+            },
+            {
+              "x": 5.8,
+              "z": 3.2
+            }
+          ],
+          "floorMaterial": "oak",
+          "ceilingMaterial": "plaster"
+        }
+      ],
+      "walls": [
+        {
+          "id": "south",
+          "start": {
+            "x": 0,
+            "z": 0
+          },
+          "end": {
+            "x": 10,
+            "z": 0
+          },
+          "height": 2.8,
+          "thickness": 0.24,
+          "materialId": "plaster",
+          "type": "exterior"
+        },
+        {
+          "id": "east",
+          "start": {
+            "x": 10,
+            "z": 0
+          },
+          "end": {
+            "x": 10,
+            "z": 10
+          },
+          "height": 2.8,
+          "thickness": 0.24,
+          "materialId": "plaster",
+          "type": "exterior"
+        },
+        {
+          "id": "north",
+          "start": {
+            "x": 0,
+            "z": 10
+          },
+          "end": {
+            "x": 10,
+            "z": 10
+          },
+          "height": 2.8,
+          "thickness": 0.24,
+          "materialId": "plaster",
+          "type": "exterior"
+        },
+        {
+          "id": "west",
+          "start": {
+            "x": 0,
+            "z": 0
+          },
+          "end": {
+            "x": 0,
+            "z": 10
+          },
+          "height": 2.8,
+          "thickness": 0.24,
+          "materialId": "plaster",
+          "type": "exterior"
+        },
+        {
+          "id": "hall-west",
+          "start": {
+            "x": 4.4,
+            "z": 0
+          },
+          "end": {
+            "x": 4.4,
+            "z": 10
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "hall-east",
+          "start": {
+            "x": 5.8,
+            "z": 0
+          },
+          "end": {
+            "x": 5.8,
+            "z": 10
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "bedrooms",
+          "start": {
+            "x": 0,
+            "z": 4.5
+          },
+          "end": {
+            "x": 4.4,
+            "z": 4.5
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "bathroom-south",
+          "start": {
+            "x": 0,
+            "z": 8
+          },
+          "end": {
+            "x": 4.4,
+            "z": 8
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "kitchen-north-a",
+          "start": {
+            "x": 5.8,
+            "z": 3.2
+          },
+          "end": {
+            "x": 8.2,
+            "z": 3.2
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "kitchen-north-b",
+          "start": {
+            "x": 8.2,
+            "z": 3.2
+          },
+          "end": {
+            "x": 8.2,
+            "z": 3.8
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        },
+        {
+          "id": "kitchen-north-c",
+          "start": {
+            "x": 8.2,
+            "z": 3.8
+          },
+          "end": {
+            "x": 10,
+            "z": 3.8
+          },
+          "height": 2.8,
+          "thickness": 0.14,
+          "materialId": "plaster",
+          "type": "interior"
+        }
+      ],
+      "openings": [
+        {
+          "id": "entrance",
+          "wallId": "south",
+          "type": "door",
+          "offset": 4.62,
+          "width": 0.96,
+          "height": 2.2,
+          "bottomElevation": 0
+        },
+        {
+          "id": "bedroom-1-door",
+          "wallId": "hall-west",
+          "type": "door",
+          "offset": 1.8,
+          "width": 0.9,
+          "height": 2.1,
+          "bottomElevation": 0
+        },
+        {
+          "id": "bedroom-2-door",
+          "wallId": "hall-west",
+          "type": "door",
+          "offset": 5.55,
+          "width": 0.9,
+          "height": 2.1,
+          "bottomElevation": 0
+        },
+        {
+          "id": "bathroom-door",
+          "wallId": "hall-west",
+          "type": "door",
+          "offset": 8.6,
+          "width": 0.85,
+          "height": 2.1,
+          "bottomElevation": 0
+        },
+        {
+          "id": "kitchen-door",
+          "wallId": "hall-east",
+          "type": "door",
+          "offset": 1.2,
+          "width": 1,
+          "height": 2.2,
+          "bottomElevation": 0
+        },
+        {
+          "id": "living-door",
+          "wallId": "hall-east",
+          "type": "door",
+          "offset": 5.5,
+          "width": 1.3,
+          "height": 2.2,
+          "bottomElevation": 0
+        },
+        {
+          "id": "bedroom-1-window",
+          "wallId": "south",
+          "type": "window",
+          "offset": 1.1,
+          "width": 1.8,
+          "height": 1.4,
+          "bottomElevation": 0.85
+        },
+        {
+          "id": "kitchen-window",
+          "wallId": "south",
+          "type": "window",
+          "offset": 7,
+          "width": 1.8,
+          "height": 1.4,
+          "bottomElevation": 0.85
+        },
+        {
+          "id": "living-window-east",
+          "wallId": "east",
+          "type": "window",
+          "offset": 5.4,
+          "width": 2.8,
+          "height": 1.65,
+          "bottomElevation": 0.65
+        },
+        {
+          "id": "living-window-north",
+          "wallId": "north",
+          "type": "window",
+          "offset": 6.5,
+          "width": 2,
+          "height": 1.4,
+          "bottomElevation": 0.85
+        },
+        {
+          "id": "bedroom-2-window",
+          "wallId": "west",
+          "type": "window",
+          "offset": 5.2,
+          "width": 1.8,
+          "height": 1.4,
+          "bottomElevation": 0.85
+        },
+        {
+          "id": "bathroom-window",
+          "wallId": "west",
+          "type": "window",
+          "offset": 8.6,
+          "width": 0.8,
+          "height": 0.7,
+          "bottomElevation": 1.6
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "id": "oak",
+      "color": "#B69A72",
+      "roughness": 0.65,
+      "metalness": 0,
+      "kind": "wood"
+    },
+    {
+      "id": "plaster",
+      "color": "#EEECE4",
+      "roughness": 0.85,
+      "metalness": 0,
+      "kind": "plaster"
+    },
+    {
+      "id": "stone",
+      "color": "#BFC1BA",
+      "roughness": 0.75,
+      "metalness": 0,
+      "kind": "tile"
+    }
+  ],
+  "furnishingPreset": {
+    "seed": 42,
+    "enabled": true
+  },
+  "spawnPoint": {
+    "x": 5.1,
+    "z": 1.4,
+    "y": 1.65,
+    "floorId": "ground",
+    "yaw": 180
+  }
+}

@@ -1,0 +1,162 @@
+HouseTour Engine furniture library
+
+Трёхместный диван Champagne — Eric Chadwick / Wayfair LLC
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlamVelvetSofa
+CC-BY-4.0 · https://creativecommons.org/licenses/by/4.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification, baked Champagne material variant, removed authoring punctual light
+
+
+Кресло из дерева и кожи — Vibrant Nordic
+https://polyhaven.com/a/modern_arm_chair_01
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Кофейный стол из камня и дерева — Amin
+https://polyhaven.com/a/modern_coffee_table_01
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Дубовый прикроватный столик с двумя полками — James Ray Cock
+https://polyhaven.com/a/side_table_01
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Обеденный стул ARC из дуба и льна — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/arc-oak-upholstered-dining-chair-09932cbc
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Деревянная консоль — Patrik Pangerl
+https://polyhaven.com/a/modern_wooden_cabinet
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Круглый дубовый стол HALO — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/halo-120-round-dining-table-d1ecf403
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Подвесной светильник с матовым плафоном — James Ray Cock
+https://polyhaven.com/a/modern_ceiling_lamp_01
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Керамическая декоративная ваза — James Ray Cock
+https://polyhaven.com/a/ceramic_vase_03
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Комнатное растение в кашпо — James Ray Cock
+https://polyhaven.com/a/potted_plant_04
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Телевизор 55 дюймов на подставке — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/flat-screen-tv-55-inch-on-a-pedestal-stand-44fcc478
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Две льняные шторы с карнизом — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/curtain-pair-open-original-interior-furnishing-8c8dbd3d
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification, recolored the original textile to a warm neutral palette and softened the normal map
+
+
+Шерстяной ковёр с тканым узором — Sanpeita Kaminuma (k3peta)
+https://note.com/3peta/n/nc86727d49d7b
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification, recolored the original textile to a warm neutral palette and softened the normal map
+
+
+Торшер с льняным абажуром — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/beacon-tripod-floor-lamp-81bd9790
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification, recolored the original textile to a warm neutral palette and softened the normal map
+
+
+Стопка книг — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/bound-three-books-b266be0c
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification
+
+
+Картина в деревянной раме — James Ray Cock
+https://polyhaven.com/a/hanging_picture_frame_02
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: prune unused resources, weld duplicate vertices, embedded WebP textures 1024px / 512px, low variant geometric simplification, removed the separate protective glass for the real-time display
+
+
+Двуспальная кровать HAVEN 160 — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/haven-160-upholstered-oak-queen-bed-0d6b78d0
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: joined compatible static mesh primitives by authored material, welded duplicate vertices, embedded WebP PBR textures at 1024px / 512px, bounded geometric simplification, calibrated placement envelope in metres
+
+
+Двустворчатый шкаф — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/two-door-wardrobe-original-interior-furnishing-34cd4585
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: joined compatible static mesh primitives by authored material, welded duplicate vertices, embedded WebP PBR textures at 1024px / 512px, bounded geometric simplification, calibrated placement envelope in metres
+
+
+Книжный стеллаж с книгами — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/filled-bookshelf-medium-original-interior-furnishing-71edbaa9
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: joined compatible static mesh primitives by authored material, welded duplicate vertices, embedded WebP PBR textures at 1024px / 512px, bounded geometric simplification, calibrated placement envelope in metres
+
+
+Скамья с корзинами ENTRY 140 — Innerscene
+https://www.innerscene.com/tools/library/3d-parts/entry-140-mudroom-bench-bacf7f7f
+CC0-1.0 · https://creativecommons.org/publicdomain/zero/1.0/
+Changes: joined compatible static mesh primitives by authored material, welded duplicate vertices, embedded WebP PBR textures at 1024px / 512px, bounded geometric simplification, calibrated placement envelope in metres
+
+
+Кухня с варочной панелью и мойкой — Pencilart; Space Mushrooms and Scopia Visual Interfaces Systems, s.l.
+https://www.sweethome3d.com/free-3d-models/
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Changes: assembled separately licensed original modules into a 2.4 m kitchen run, smoothed and simplified dense cabinet hardware, converted original OBJ/MTL to glTF 2.0 and metric placement sizes, mapped original finish slots to PBR roles, welded vertices and embedded existing textures as WebP, simplified Low mesh tier
+3DrawerCabinet — Pencilart
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip
+kitchenSinkWithMarble — Pencilart
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/kitchenSinkWithMarble.zip
+2DoorLowerCabinet — Pencilart
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorLowerCabinet.zip
+2DoorUpperCabinet — Pencilart
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorUpperCabinet.zip
+kitchenHood — Space Mushrooms and Scopia Visual Interfaces Systems, s.l.
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/kitchenHood.zip
+induction-cooker-4-zones — Space Mushrooms and Scopia Visual Interfaces Systems, s.l.
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/induction-cooker-4-zones.zip
+
+Тумба с раковиной и зеркалом — Scopia Visual Interfaces Systems, s.l.
+https://www.sweethome3d.com/free-3d-models/
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Changes: converted original OBJ/MTL to glTF 2.0 and metric placement sizes, mapped original finish slots to PBR roles, welded vertices and embedded existing textures as WebP, simplified Low mesh tier, isolated original forward-facing mirror glass in its own node and adjusted timber finish
+bathroom_vanity — Scopia Visual Interfaces Systems, s.l.
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip
+
+Душевая кабина с прозрачным стеклом — Ola-Kristian HOFF
+https://sourceforge.net/p/sweethome3d/d-models/370/
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Changes: converted original OBJ/MTL to glTF 2.0 and metric placement sizes, mapped original finish slots to PBR roles, welded vertices and embedded existing textures as WebP, simplified Low mesh tier
+shower_cabin — Ola-Kristian HOFF
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip
+
+Керамический унитаз — Jay-Artist (Jay Hardy)
+https://www.blendswap.com/blend/24948
+CC-BY-3.0 · https://creativecommons.org/licenses/by/3.0/
+Changes: converted original OBJ/MTL to glTF 2.0 and metric placement sizes, mapped original finish slots to PBR roles, welded vertices and embedded existing textures as WebP, simplified Low mesh tier
+toilets_unit_jay_hardy — Jay-Artist (Jay Hardy)
+https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip
+
+Powered by Poly Haven: https://polyhaven.com/
+The fixture-set directory contains the original fixture and kitchen module credits.

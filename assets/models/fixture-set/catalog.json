@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "units": "m",
+  "models": [
+    {
+      "id": "pencilart-scopia-kitchen",
+      "kind": "cabinet",
+      "label": "Кухня с варочной панелью и мойкой",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 2.4,
+        "y": 2.15,
+        "z": 0.6
+      },
+      "nativeDimensions": {
+        "x": 2.4,
+        "y": 2.15,
+        "z": 0.6
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Pencilart handles and Scopia hood controls lie on the positive-Z side.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.sweethome3d.com/free-3d-models/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip",
+      "sourceSha256": "25342f7e41f92683a757ba42f4edc50207db09b30941f9615bee104def5440e5",
+      "creator": "Pencilart; Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "assembled separately licensed original modules into a 2.4 m kitchen run",
+        "smoothed and simplified dense cabinet hardware",
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier"
+      ],
+      "originalBytes": 707115,
+      "sourceComponents": [
+        {
+          "id": "3DrawerCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip",
+          "sha256": "25342f7e41f92683a757ba42f4edc50207db09b30941f9615bee104def5440e5",
+          "bytes": 67204,
+          "sourceBounds": {
+            "min": [
+              -2.13196,
+              -3.46604,
+              -2.06925
+            ],
+            "max": [
+              1.79305,
+              2.94324,
+              4.35961
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "kitchenSinkWithMarble",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/kitchenSinkWithMarble.zip",
+          "sha256": "8bee3876f2588b2cbc8da7c7fdd19b3e1a238736fc8cc32888ae670d6bfc5936",
+          "bytes": 443061,
+          "sourceBounds": {
+            "min": [
+              -1.7613,
+              -2.0128,
+              -1.224
+            ],
+            "max": [
+              1.9057,
+              3.2726,
+              1.5734
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "2DoorLowerCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorLowerCabinet.zip",
+          "sha256": "f9186749c2b985df060eb850a47c06ed3117162212db917ff8424f84793f185f",
+          "bytes": 83705,
+          "sourceBounds": {
+            "min": [
+              -3.4887,
+              -3.7782,
+              -3.2648
+            ],
+            "max": [
+              3.8049,
+              2.7602,
+              2.3757
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "2DoorUpperCabinet",
+          "creator": "Pencilart",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorUpperCabinet.zip",
+          "sha256": "3aa47f0ed54ce4efb926bd941f79ab7eee24f50a3caee657b06b52df466ce314",
+          "bytes": 49187,
+          "sourceBounds": {
+            "min": [
+              -1.9512,
+              -2.7175,
+              -2.0977
+            ],
+            "max": [
+              4.7949,
+              3.2778,
+              1.8294
+            ],
+            "units": "authoring units"
+          }
+        },
+        {
+          "id": "kitchenHood",
+          "creator": "Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/kitchenHood.zip",
+          "sha256": "312227f6b82758101523655235bb8c4b6148f7faf29b22c3663996ce83e2ae5d",
+          "bytes": 31647,
+          "sourceBounds": {
+            "min": [
+              -29.9,
+              -7.2,
+              -25
+            ],
+            "max": [
+              29.9,
+              7.1,
+              26.418
+            ],
+            "units": "cm"
+          }
+        },
+        {
+          "id": "induction-cooker-4-zones",
+          "creator": "Space Mushrooms and Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/induction-cooker-4-zones.zip",
+          "sha256": "40136b7754dfb7e234b96a721fda53e8fe2256be36e2a7ff2611312bc65f7de5",
+          "bytes": 32311,
+          "sourceBounds": {
+            "min": [
+              -27.999998,
+              -0.2,
+              -24.749998
+            ],
+            "max": [
+              28.000002,
+              0.2,
+              24.750004
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/fixture-set/pencilart-scopia-kitchen.glb",
+          "bytes": 1135912,
+          "sha256": "98385f12fef99df280cc748877ce7516ab54fc44bfed7589438317e8e2dd6316",
+          "textureLimit": 1024,
+          "triangles": 47431
+        },
+        "low": {
+          "url": "assets/models/fixture-set/pencilart-scopia-kitchen.low.glb",
+          "bytes": 760692,
+          "sha256": "09d0bf3f1c715dccd533d56cc69d726cab04c4defbe8caed8c51bc8c0eebf21d",
+          "textureLimit": 512,
+          "triangles": 29814
+        }
+      }
+    },
+    {
+      "id": "scopia-vanity",
+      "kind": "vanity",
+      "label": "Тумба с раковиной и зеркалом",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.75,
+        "y": 1.9,
+        "z": 0.5
+      },
+      "nativeDimensions": {
+        "x": 1.07093,
+        "y": 2.07855,
+        "z": 0.38498
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Drawer hardware and the mirror face point toward +Z, faucet and mirror backing toward −Z.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.sweethome3d.com/free-3d-models/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip",
+      "sourceSha256": "2806dbb62ebb18b856d985f736ec7ae4292245fc57620cbe6c00896edf429b7d",
+      "creator": "Scopia Visual Interfaces Systems, s.l.",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier",
+        "isolated original forward-facing mirror glass in its own node and adjusted timber finish"
+      ],
+      "originalBytes": 200844,
+      "sourceComponents": [
+        {
+          "id": "bathroom_vanity",
+          "creator": "Scopia Visual Interfaces Systems, s.l.",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.sweethome3d.com/free-3d-models/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip",
+          "sha256": "2806dbb62ebb18b856d985f736ec7ae4292245fc57620cbe6c00896edf429b7d",
+          "bytes": 200844,
+          "sourceBounds": {
+            "min": [
+              -50.775,
+              -81.531,
+              -17.196
+            ],
+            "max": [
+              56.318,
+              126.324,
+              21.302
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "mirrorBounds": {
+        "min": [
+          -0.21098367869853973,
+          1.1180158853530884,
+          -0.23727206885814667
+        ],
+        "max": [
+          0.21098367869853973,
+          1.8468085527420044,
+          -0.23727206885814667
+        ]
+      },
+      "variants": {
+        "high": {
+          "url": "assets/models/fixture-set/scopia-vanity.glb",
+          "bytes": 418064,
+          "sha256": "a4b46f481dafc2e6b801f3763815e7840e1ac3dc07cf08832fe353b7f0d54edc",
+          "textureLimit": 1024,
+          "triangles": 19126
+        },
+        "low": {
+          "url": "assets/models/fixture-set/scopia-vanity.low.glb",
+          "bytes": 274388,
+          "sha256": "08ad256b063ea1dfef1765f53d7f1bd38971cc923685b1fa0b842155ec9f86ba",
+          "textureLimit": 512,
+          "triangles": 12046
+        }
+      }
+    },
+    {
+      "id": "hoff-shower-cabin",
+      "kind": "shower",
+      "label": "Душевая кабина с прозрачным стеклом",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.9,
+        "y": 2.05,
+        "z": 0.9
+      },
+      "nativeDimensions": {
+        "x": 0.9,
+        "y": 1.99,
+        "z": 0.900001
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Fittings attach on the minimum-Z rear plane; sliding glass and entry face +Z.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://sourceforge.net/p/sweethome3d/d-models/370/",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip",
+      "sourceSha256": "d246173f10ab4a0a53011acd40e23a0169b7af6bfe4e34f7bbc6052878baf405",
+      "creator": "Ola-Kristian HOFF",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier"
+      ],
+      "originalBytes": 18369,
+      "sourceComponents": [
+        {
+          "id": "shower_cabin",
+          "creator": "Ola-Kristian HOFF",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://sourceforge.net/p/sweethome3d/d-models/370/",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip",
+          "sha256": "d246173f10ab4a0a53011acd40e23a0169b7af6bfe4e34f7bbc6052878baf405",
+          "bytes": 18369,
+          "sourceBounds": {
+            "min": [
+              2.000002,
+              -0.000016,
+              1.189833
+            ],
+            "max": [
+              92,
+              199,
+              91.189896
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/fixture-set/hoff-shower-cabin.glb",
+          "bytes": 44092,
+          "sha256": "09e1fd563ffbe83b6e648d1c4eea7e32e82883aba2c927cb3251de56130f9652",
+          "textureLimit": 1024,
+          "triangles": 1402
+        },
+        "low": {
+          "url": "assets/models/fixture-set/hoff-shower-cabin.low.glb",
+          "bytes": 37456,
+          "sha256": "ba21ef7204be468c4744a15ede86b0b3578285a9900574d5808fccdedb2a69c8",
+          "textureLimit": 512,
+          "triangles": 1060
+        }
+      }
+    },
+    {
+      "id": "jay-hardy-toilet",
+      "kind": "toilet",
+      "label": "Керамический унитаз",
+      "style": [
+        "scandinavian",
+        "minimal",
+        "warm"
+      ],
+      "dimensions": {
+        "x": 0.42,
+        "y": 0.766,
+        "z": 0.58
+      },
+      "nativeDimensions": {
+        "x": 0.41252,
+        "y": 0.76579,
+        "z": 0.54386
+      },
+      "authoredFront": "+Z after conversion",
+      "yawCorrection": 0,
+      "orientationEvidence": "Bowl protrudes toward +Z, tall cistern sits on the minimum-Z rear side.",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://www.blendswap.com/blend/24948",
+      "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip",
+      "sourceSha256": "0a98c4b1137acf93c62d1a3b5b064ed7a1196576edff5e3182ccf6546ea72e91",
+      "creator": "Jay-Artist (Jay Hardy)",
+      "provider": "Sweet Home 3D model collection",
+      "modifications": [
+        "converted original OBJ/MTL to glTF 2.0 and metric placement sizes",
+        "mapped original finish slots to PBR roles",
+        "welded vertices and embedded existing textures as WebP",
+        "simplified Low mesh tier"
+      ],
+      "originalBytes": 153637,
+      "sourceComponents": [
+        {
+          "id": "toilets_unit_jay_hardy",
+          "creator": "Jay-Artist (Jay Hardy)",
+          "license": "CC-BY-3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "https://www.blendswap.com/blend/24948",
+          "download": "https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip",
+          "sha256": "0a98c4b1137acf93c62d1a3b5b064ed7a1196576edff5e3182ccf6546ea72e91",
+          "bytes": 153637,
+          "sourceBounds": {
+            "min": [
+              -20.318,
+              0.154,
+              0.42
+            ],
+            "max": [
+              20.934,
+              76.733,
+              54.806
+            ],
+            "units": "cm"
+          }
+        }
+      ],
+      "variants": {
+        "high": {
+          "url": "assets/models/fixture-set/jay-hardy-toilet.glb",
+          "bytes": 563188,
+          "sha256": "fc83e119b645ce82981c8052bfe07e304999030fb266edfd6a4740f3fb10b4f2",
+          "textureLimit": 1024,
+          "triangles": 30470
+        },
+        "low": {
+          "url": "assets/models/fixture-set/jay-hardy-toilet.low.glb",
+          "bytes": 353668,
+          "sha256": "ef8f2c287aa092cae9e98bf58e463681cd6046c9756f38852c518c5ed4c5213b",
+          "textureLimit": 512,
+          "triangles": 18891
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+HouseTour Engine external interior fixture models
+
+Кухня с варочной панелью и мойкой
+License: https://creativecommons.org/licenses/by/3.0/
+3DrawerCabinet — Pencilart
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/3DrawerCabinet.zip
+kitchenSinkWithMarble — Pencilart
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/kitchenSinkWithMarble.zip
+2DoorLowerCabinet — Pencilart
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorLowerCabinet.zip
+2DoorUpperCabinet — Pencilart
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/2DoorUpperCabinet.zip
+kitchenHood — Space Mushrooms and Scopia Visual Interfaces Systems, s.l.
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/kitchenHood.zip
+induction-cooker-4-zones — Space Mushrooms and Scopia Visual Interfaces Systems, s.l.
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/induction-cooker-4-zones.zip
+Adaptations: assembled separately licensed original modules into a 2.4 m kitchen run; smoothed and simplified dense cabinet hardware; converted original OBJ/MTL to glTF 2.0 and metric placement sizes; mapped original finish slots to PBR roles; welded vertices and embedded existing textures as WebP; simplified Low mesh tier
+
+Тумба с раковиной и зеркалом
+License: https://creativecommons.org/licenses/by/3.0/
+bathroom_vanity — Scopia Visual Interfaces Systems, s.l.
+  Model page: https://www.sweethome3d.com/free-3d-models/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/scopia/bathroom_vanity.zip
+Adaptations: converted original OBJ/MTL to glTF 2.0 and metric placement sizes; mapped original finish slots to PBR roles; welded vertices and embedded existing textures as WebP; simplified Low mesh tier; isolated original forward-facing mirror glass in its own node and adjusted timber finish
+
+Душевая кабина с прозрачным стеклом
+License: https://creativecommons.org/licenses/by/3.0/
+shower_cabin — Ola-Kristian HOFF
+  Model page: https://sourceforge.net/p/sweethome3d/d-models/370/
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/shower_cabin.zip
+Adaptations: converted original OBJ/MTL to glTF 2.0 and metric placement sizes; mapped original finish slots to PBR roles; welded vertices and embedded existing textures as WebP; simplified Low mesh tier
+
+Керамический унитаз
+License: https://creativecommons.org/licenses/by/3.0/
+toilets_unit_jay_hardy — Jay-Artist (Jay Hardy)
+  Model page: https://www.blendswap.com/blend/24948
+  Original archive: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/blendswap-cc-by/toilets_unit_jay_hardy.zip
+Adaptations: converted original OBJ/MTL to glTF 2.0 and metric placement sizes; mapped original finish slots to PBR roles; welded vertices and embedded existing textures as WebP; simplified Low mesh tier
