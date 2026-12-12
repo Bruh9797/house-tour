@@ -16,6 +16,69 @@
       "kind": "Tonemapped equirectangular photograph, 8192×4096"
     },
     {
+      "id": "fir_sapling",
+      "name": "Fir Sapling",
+      "author": "Rob Tuytel, Rico Cilliers",
+      "source": "https://polyhaven.com/a/fir_sapling",
+      "metadata": "https://api.polyhaven.com/info/fir_sapling",
+      "files": "https://api.polyhaven.com/files/fir_sapling",
+      "sourceMd5": "7b1a5ceae7be69954510b5a5c719b4fb",
+      "local": "fir-tree.glb",
+      "bytes": 3273052,
+      "sha256": "e48633a63516e009ee9946f2116ce4a1a6c413c73ed6f568f1806bb75511f583",
+      "before": {
+        "primitives": 6,
+        "triangles": 433021
+      },
+      "after": {
+        "primitives": 2,
+        "triangles": 43958
+      },
+      "optimization": "One variant where available; weld/deduplicate/prune, simplify ratio 0.28, WebP PBR maps ≤512px. No runtime decoder required."
+    },
+    {
+      "id": "shrub_02",
+      "name": "Shrub 02",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "metadata": "https://api.polyhaven.com/info/shrub_02",
+      "files": "https://api.polyhaven.com/files/shrub_02",
+      "sourceMd5": "8f7254d279c0c49c0b3edfe260aa5c86",
+      "local": "garden-shrub.glb",
+      "bytes": 226516,
+      "sha256": "15177b982dc0b8cbbd44b22c70f4556038c4b0fd7a86ae1838de07ac2db1c9d7",
+      "before": {
+        "primitives": 4,
+        "triangles": 27254
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 4932
+      },
+      "optimization": "One variant where available; weld/deduplicate/prune, simplify ratio 0.65, WebP PBR maps ≤512px. No runtime decoder required."
+    },
+    {
+      "id": "shrub_03",
+      "name": "Shrub 03",
+      "author": "Rico Cilliers",
+      "source": "https://polyhaven.com/a/shrub_03",
+      "metadata": "https://api.polyhaven.com/info/shrub_03",
+      "files": "https://api.polyhaven.com/files/shrub_03",
+      "sourceMd5": "2c1ef10ff17e23f81d29c851d1409c9a",
+      "local": "garden-fern.glb",
+      "bytes": 169672,
+      "sha256": "dfb41f13295ee978390bd6030541a961610f773726bc8009453b6b275f66208f",
+      "before": {
+        "primitives": 4,
+        "triangles": 8287
+      },
+      "after": {
+        "primitives": 1,
+        "triangles": 2385
+      },
+      "optimization": "One variant where available; weld/deduplicate/prune, simplify ratio 1, WebP PBR maps ≤512px. No runtime decoder required."
+    },
+    {
       "id": "forest_slope_2k",
       "name": "Forest Slope 2K",
       "author": "Andreas Mischok",
