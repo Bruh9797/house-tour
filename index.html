@@ -7,12 +7,45 @@
     <meta name="description" content="HouseTour Engine — интерактивный 3D-тур дома из JSON-планировки. Прогулка, отделка и план помещений." />
     <title>HouseTour Engine — пространство вашего дома</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./assets/index-Dtqyiuez.js"></script>
+    <script type="module" crossorigin src="./assets/index-B50oraz9.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/playcanvas-CM7Nk8Cy.js">
     <link rel="stylesheet" crossorigin href="./assets/index-BXiIegOC.css">
   </head>
   <body>
-    <canvas id="tour-canvas" aria-label="Интерактивный 3D-тур дома"></canvas>
-    <div id="app"></div>
+    <style>
+      #tour-load{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;background:radial-gradient(ellipse at top,#f9f8f2,#e3e5dc);color:#293e34;font:16px/1.5 system-ui,sans-serif;text-align:center;padding:20px;overflow:auto}
+      #tour-load[hidden]{display:none}
+      #tour-load h1{font:normal clamp(30px,5vw,51px)/1.16 Georgia,serif;letter-spacing:-.04em;margin:24px 0 14px}
+      #tour-load p{margin:0 auto;max-width:36ch;color:#47594d}
+      #tour-load .track{height:4px;width:min(64vw,320px);background:#d0d6cb;margin:32px auto;border-radius:4px;overflow:hidden}
+      #tour-load .track:before{content:"";display:block;width:40%;height:100%;background:#405e49;animation:travel 1.6s ease-in-out infinite alternate}
+      @keyframes travel{to{transform:translateX(150%)}}
+      @media(prefers-reduced-motion:reduce){#tour-load .track:before{animation:none;width:100%}}
+      #tour-load button{background:#293e34;color:white;border:0;border-radius:30px;font:inherit;cursor:pointer;padding:12px 24px;margin-top:24px}
+    </style>
+    <section id="tour-load" aria-live="polite" aria-atomic="true">
+      <div>
+        <svg width="112" height="72" viewBox="0 0 112 72" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M2 66h108M12 66V31L42 7l30 24v35M42 7h30l29 24v35M72 31h29M24 66V37h36v29M36 37v29M48 37v29M81 42h11v13H81z"/>
+        </svg>
+        <h1>Загружаем 3D-тур</h1>
+        <p>Подготавливаем дом…</p>
+        <div class="track" role="progressbar" aria-label="Загрузка тура"></div>
+        <button type="button" hidden>Попробовать снова</button>
+      </div>
+    </section>
+    <canvas inert id="tour-canvas" aria-label="Интерактивный 3D-тур дома"></canvas>
+    <div inert id="app"></div>
+    <script>
+      document.querySelector('#tour-load button').onclick = () => location.reload();
+      window.addEventListener('error', function(event) {
+        if (!(event.target instanceof HTMLScriptElement)) return;
+        const screen = document.getElementById('tour-load');
+        screen.querySelector('h1').textContent = 'Не удалось открыть тур';
+        screen.querySelector('p').textContent = 'Проверьте подключение к интернету и повторите загрузку.';
+        screen.querySelector('.track').hidden = true;
+        screen.querySelector('button').hidden = false;
+      }, true);
+    </script>
   </body>
 </html>
